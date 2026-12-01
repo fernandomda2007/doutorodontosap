@@ -1,0 +1,2914 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Doutor Odonto Santo Antônio da Platina | Implantes, Aparelhos e Procedimentos
+    </title>
+    <meta
+      name="description"
+      content="Doutor Odonto Santo Antônio da Platina: implantes dentários, ortodontia, alinhadores, clareamento, facetas, clínica geral e odontopediatria no Centro. Agende sua avaliação."
+    />
+
+    <!-- Open Graph & Favicon -->
+    <meta
+      property="og:title"
+      content="Doutor Odonto Santo Antônio da Platina | Implantes, Aparelhos e Procedimentos"
+    />
+    <meta
+      property="og:description"
+      content="Implantes, ortodontia, estética e clínica geral em Santo Antônio da Platina. Agende sua avaliação pelo WhatsApp."
+    />
+    <meta
+      property="og:image"
+      content="https://i.postimg.cc/bvysMmnN/Imagem-do-Chat-GPT-1-de-dez-de-2026-11-40-45.webp"
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      href="https://i.postimg.cc/Mp8c06K5/Imagem-do-Chat-GPT-1-de-dez-de-2026-11-40-37.png"
+    />
+
+    <!-- Google Fonts: Bodoni Moda & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,300;6..96,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Dados Estruturados JSON-LD (Schema.org Dentist) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dentist",
+        "name": "Doutor Odonto Santo Antônio da Platina | Implantes, Aparelhos e Procedimentos",
+        "image": "https://i.postimg.cc/bvysMmnN/Imagem-do-Chat-GPT-1-de-dez-de-2026-11-40-45.webp",
+        "telephone": "+55-43-99957-7190",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Rui Barbosa, 1245 - Centro",
+          "addressLocality": "Santo Antônio da Platina",
+          "addressRegion": "PR",
+          "postalCode": "86430-000",
+          "addressCountry": "BR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -23.2932356,
+          "longitude": -50.0732702
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "19:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "12:00"
+          }
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": 4.9,
+          "reviewCount": 113
+        }
+      }
+    </script>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- React 18, ReactDOM 18, Framer Motion & Babel Standalone -->
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.production.min.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/framer-motion@10.16.4/dist/framer-motion.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background-color: #a9c6dc;
+        color: #12384a;
+        font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+        overflow-x: hidden;
+      }
+      .font-serif-display {
+        font-family: "Bodoni Moda", Georgia, serif;
+        font-weight: 300;
+      }
+      .font-sans-ui {
+        font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      }
+      .btn-shimmer-bar {
+        position: absolute;
+        top: 0;
+        left: -120%;
+        width: 75%;
+        height: 100%;
+        background: linear-gradient(
+          115deg,
+          transparent 0%,
+          rgba(255, 255, 255, 0.36) 50%,
+          transparent 100%
+        );
+        animation: btnShimmer 3.5s infinite ease-in-out;
+      }
+      @keyframes btnShimmer {
+        0%,
+        55% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(360%);
+        }
+      }
+      .marquee-track {
+        display: flex;
+        width: max-content;
+        animation: marqueeScroll 32s linear infinite;
+      }
+      .marquee-track:hover {
+        animation-play-state: paused;
+      }
+      @keyframes marqueeScroll {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .hero-logo-specular-beam {
+        position: absolute;
+        top: -25%;
+        left: -130%;
+        width: 65%;
+        height: 150%;
+        background: linear-gradient(
+          112deg,
+          transparent 0%,
+          rgba(255, 255, 255, 0.08) 32%,
+          rgba(255, 255, 255, 0.52) 50%,
+          rgba(255, 255, 255, 0.08) 68%,
+          transparent 100%
+        );
+        animation: heroLogoSpecular 5s cubic-bezier(0.22, 1, 0.36, 1) 0.9s
+          infinite;
+      }
+      @keyframes heroLogoSpecular {
+        0% {
+          transform: translateX(0) skewX(-18deg);
+          opacity: 0;
+        }
+        6% {
+          opacity: 1;
+        }
+        28% {
+          transform: translateX(420%) skewX(-18deg);
+          opacity: 0.95;
+        }
+        32%,
+        100% {
+          transform: translateX(420%) skewX(-18deg);
+          opacity: 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .btn-shimmer-bar,
+        .marquee-track,
+        .hero-logo-specular-beam {
+          animation: none;
+        }
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+      const { useState, useEffect, useRef, useMemo } = React;
+
+      // Extração segura do Framer Motion (com fallback caso bloqueado por rede)
+      const MotionLib = window.Motion || {};
+      const motion =
+        MotionLib.motion ||
+        new Proxy(
+          {},
+          {
+            get: (_, tag) =>
+              React.forwardRef(({ children, ...props }, ref) => {
+                const {
+                  initial,
+                  animate,
+                  exit,
+                  transition,
+                  variants,
+                  whileHover,
+                  whileTap,
+                  whileInView,
+                  viewport,
+                  onAnimationComplete,
+                  drag,
+                  dragConstraints,
+                  onDragEnd,
+                  style,
+                  ...rest
+                } = props;
+                return React.createElement(
+                  tag,
+                  { ref, style, ...rest },
+                  children
+                );
+              }),
+          }
+        );
+      const AnimatePresence =
+        MotionLib.AnimatePresence || (({ children }) => <>{children}</>);
+      const useScroll =
+        MotionLib.useScroll || (() => ({ scrollYProgress: { get: () => 0 } }));
+      const useTransform = MotionLib.useTransform || (() => 0);
+      const useSpring = MotionLib.useSpring || ((v) => v);
+      const useMotionValue =
+        MotionLib.useMotionValue ||
+        ((v) => ({ get: () => v, set: () => {} }));
+      const useInView = MotionLib.useInView || (() => true);
+      const useReducedMotion = MotionLib.useReducedMotion || (() => false);
+
+      /* ========================================================================
+         ÍCONES VETORIAIS INLINE (estilo Lucide, leves e nítidos)
+         ======================================================================== */
+      const IconBase = ({ children, className = "w-4 h-4", ...props }) => (
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          className={className}
+          aria-hidden="true"
+          {...props}
+        >
+          {children}
+        </svg>
+      );
+
+      const ArrowUpRight = (props) => (
+        <IconBase {...props}>
+          <path d="M7 17L17 7" />
+          <path d="M7 7h10v10" />
+        </IconBase>
+      );
+      const ArrowRight = (props) => (
+        <IconBase {...props}>
+          <path d="M5 12h14" />
+          <path d="m12 5 7 7-7 7" />
+        </IconBase>
+      );
+      const MenuIcon = (props) => (
+        <IconBase {...props}>
+          <line x1="4" x2="20" y1="12" y2="12" />
+          <line x1="4" x2="20" y1="6" y2="6" />
+          <line x1="4" x2="20" y1="18" y2="18" />
+        </IconBase>
+      );
+      const XIcon = (props) => (
+        <IconBase {...props}>
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </IconBase>
+      );
+      const MapPin = (props) => (
+        <IconBase {...props}>
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+          <circle cx="12" cy="10" r="3" />
+        </IconBase>
+      );
+      const ClockIcon = (props) => (
+        <IconBase {...props}>
+          <circle cx="12" cy="12" r="10" />
+          <polyline points="12 6 12 12 16 14" />
+        </IconBase>
+      );
+      const InstagramIcon = (props) => (
+        <IconBase {...props}>
+          <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+          <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+        </IconBase>
+      );
+      const NavigationIcon = (props) => (
+        <IconBase {...props}>
+          <polygon points="3 11 22 2 13 21 11 13 3 11" />
+        </IconBase>
+      );
+      const ExternalLinkIcon = (props) => (
+        <IconBase {...props}>
+          <path d="M15 3h6v6" />
+          <path d="M10 14 21 3" />
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+        </IconBase>
+      );
+      const ChevronDown = (props) => (
+        <IconBase {...props}>
+          <path d="m6 9 6 6 6-6" />
+        </IconBase>
+      );
+      const ChevronLeft = (props) => (
+        <IconBase {...props}>
+          <path d="m15 18-6-6 6-6" />
+        </IconBase>
+      );
+      const ChevronRight = (props) => (
+        <IconBase {...props}>
+          <path d="m9 18 6-6-6-6" />
+        </IconBase>
+      );
+      const StarIcon = (props) => (
+        <IconBase {...props}>
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+        </IconBase>
+      );
+      const CheckIcon = (props) => (
+        <IconBase {...props}>
+          <path d="M20 6 9 17l-5-5" />
+        </IconBase>
+      );
+      const CheckCheckIcon = (props) => (
+        <IconBase {...props}>
+          <path d="M18 6 7 17l-5-5" />
+          <path d="m22 10-7.5 7.5L13 16" />
+        </IconBase>
+      );
+      const PhoneIcon = (props) => (
+        <IconBase {...props}>
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+        </IconBase>
+      );
+      const SparklesIcon = (props) => (
+        <IconBase {...props}>
+          <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+        </IconBase>
+      );
+      const MessageCircleIcon = (props) => (
+        <IconBase {...props}>
+          <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+        </IconBase>
+      );
+
+      /* ========================================================================
+         1. CONFIGURAÇÃO CENTRALIZADA (src/config/clinic.ts)
+         ======================================================================== */
+      const CLINIC_CONFIG = {
+        nome: "Doutor Odonto Santo Antônio da Platina",
+        nomeCompleto:
+          "Doutor Odonto Santo Antônio da Platina | Implantes, Aparelhos e Procedimentos",
+        endereco:
+          "Rua Rui Barbosa, 1245 — Centro, Santo Antônio da Platina - PR, CEP 86430-000",
+        horarioResumo:
+          "Segunda a sexta, 9h às 19h · Sábado, 9h às 12h · Domingo fechado",
+        horariosDetalhados: [
+          { dias: "Segunda a sexta", horario: "9h às 19h" },
+          { dias: "Sábado", horario: "9h às 12h" },
+          { dias: "Domingo", horario: "Fechado" },
+        ],
+        notaGoogle: 4.9,
+        totalAvaliacoes: 113,
+        whatsappNumero: "5543999577190",
+        whatsappExibicao: "(43) 99957-7190",
+        mensagemPadrao:
+          "Olá! Vim pelo site da Doutor Odonto Santo Antônio da Platina e gostaria de agendar uma avaliação. Pode me informar os horários disponíveis?",
+        instagramUrl: "https://www.instagram.com/p/Dfcb6ykKqkj/",
+        googleMapsUrl:
+          "https://www.google.com/maps/place/Doutor+Odonto+Santo+Ant%C3%B4nio+da+Platina+%7C+Implantes,+Aparelhos+e+Procedimentos/@-23.2927256,-50.0761432,17z/data=!4m16!1m9!3m8!1s0x94ea83ec45f4d29d:0x3a8f9fe32b7d3deb!2sDoutor+Odonto+Santo+Ant%C3%B4nio+da+Platina+%7C+Implantes,+Aparelhos+e+Procedimentos!8m2!3d-23.2932356!4d-50.0732702!9m1!1b1!16s%2Fg%2F11yh2vbffv!3m5!1s0x94ea83ec45f4d29d:0x3a8f9fe32b7d3deb!8m2!3d-23.2932356!4d-50.0732702!16s%2Fg%2F11yh2vbffv?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+        mapsEmbedUrl:
+          "https://www.google.com/maps?q=-23.2932356,-50.0732702&z=17&output=embed",
+        mapsRouteUrl:
+          "https://www.google.com/maps/dir/?api=1&destination=-23.2932356,-50.0732702",
+        geo: {
+          latitude: -23.2932356,
+          longitude: -50.0732702,
+        },
+        // Campo opcional: renderizado no rodapé SOMENTE se preenchido
+        responsavelTecnico: "",
+        imagens: {
+          logo: "https://i.postimg.cc/Mp8c06K5/Imagem-do-Chat-GPT-1-de-dez-de-2026-11-40-37.png",
+          fachada:
+            "https://i.postimg.cc/bvysMmnN/Imagem-do-Chat-GPT-1-de-dez-de-2026-11-40-45.webp",
+        },
+        marqueeItens: [
+          "Implantes",
+          "Ortodontia",
+          "Alinhadores",
+          "Clareamento",
+          "Facetas",
+          "Lentes de contato dental",
+          "Limpeza",
+          "Odontopediatria",
+        ],
+        tratamentos: [
+          {
+            id: "implantes",
+            area: "Implantes e reabilitação",
+            areaCurta: "Implantes",
+            descricao:
+              "Soluções planejadas para devolver conforto ao mastigar e segurança ao sorrir.",
+            procedimentos: [
+              "Implantes dentários",
+              "Protocolo dentário (protocolo fixo)",
+              "Próteses dentárias (fixas ou removíveis)",
+            ],
+          },
+          {
+            id: "ortodontia",
+            area: "Ortodontia",
+            areaCurta: "Ortodontia",
+            descricao:
+              "Alinhamento dental acompanhado de perto em cada etapa do cuidado.",
+            procedimentos: [
+              "Aparelhos ortodônticos fixos",
+              "Aparelhos ortodônticos móveis",
+              "Alinhadores",
+              "Contenção ortodôntica",
+            ],
+          },
+          {
+            id: "estetica",
+            area: "Estética",
+            areaCurta: "Estética",
+            descricao:
+              "Procedimentos pensados para valorizar a harmonia natural do seu sorriso.",
+            procedimentos: [
+              "Clareamento dental",
+              "Facetas de porcelana ou resina",
+              "Lentes de contato dental",
+              "Contorno estético gengival",
+              "Coroas dentárias",
+            ],
+          },
+          {
+            id: "clinica-geral",
+            area: "Clínica geral, prevenção e cirurgias",
+            areaCurta: "Clínica geral",
+            descricao:
+              "Cuidado contínuo para manter a saúde bucal em dia, de crianças a adultos.",
+            procedimentos: [
+              "Limpeza",
+              "Restauração / obturação",
+              "Tratamento de canal",
+              "Extração de dentes e sisos",
+              "Odontopediatria",
+            ],
+          },
+        ],
+        periodos: [
+          {
+            id: "manha",
+            label: "Manhã",
+            frase: "Prefiro o período da manhã.",
+          },
+          {
+            id: "tarde",
+            label: "Tarde",
+            frase: "Prefiro o período da tarde.",
+          },
+          {
+            id: "sabado",
+            label: "Sábado de manhã",
+            frase: "Prefiro o período de sábado de manhã.",
+          },
+        ],
+        depoimentos: [
+          {
+            id: 1,
+            texto:
+              "Atendimentos das dentistas e atendentes são de excelente qualidade, recomendo demais, parabéns pessoal 🙏",
+            autor: "Paciente · Avaliação no Google",
+          },
+          {
+            id: 2,
+            texto:
+              "Super recomendo, atendimento nota 10 desde a recepção até ao consultório de atendimento, fui muito bem acolhida!",
+            autor: "Paciente · Avaliação no Google",
+          },
+          {
+            id: 3,
+            texto:
+              "A melhor clínica! Atendimento personalizado, com uma equipe profissional fantástica. A educação e a simpatia é a marca registrada deste lugar, e a Dra. Fadini com um profissional excepcional. Super recomendo!",
+            autor: "Paciente · Avaliação no Google",
+          },
+          {
+            id: 4,
+            texto:
+              "Oi, pessoal da Doutor Odonto! Quero deixar registrado que minha experiência foi excelente! Atendimento impecável, muito atenciosos, profissional explicou tudo com clareza. A equipe toda é super acolhedora e o ambiente transmite muita confiança. Nota 10 com certeza! Já estou recomendando para amigos e familiares. Parabéns pelo ótimo trabalho e pelo cuidado com cada detalhe! 👏😁",
+            autor: "Paciente · Avaliação no Google",
+          },
+        ],
+        mensagens: {
+          porArea: (area) =>
+            `Olá! Vim pelo site da Doutor Odonto Santo Antônio da Platina e gostaria de agendar uma avaliação na área de ${area.toLowerCase()}. Pode me informar os horários disponíveis?`,
+          porProcedimento: (procedimento) => {
+            if (procedimento.toLowerCase() === "odontopediatria") {
+              return "Olá! Vim pelo site da Doutor Odonto Santo Antônio da Platina e gostaria de agendar uma consulta de odontopediatria. É para uma criança. Pode me informar os horários disponíveis?";
+            }
+            return `Olá! Vim pelo site da Doutor Odonto Santo Antônio da Platina e gostaria de agendar uma avaliação para ${procedimento}. Pode me informar os horários disponíveis?`;
+          },
+          agendamentoRapido: (area, procedimento, periodoFrase) => {
+            let base = CLINIC_CONFIG.mensagemPadrao;
+            if (procedimento) {
+              base = CLINIC_CONFIG.mensagens.porProcedimento(procedimento);
+            } else if (area) {
+              base = CLINIC_CONFIG.mensagens.porArea(area);
+            }
+            if (periodoFrase) {
+              return `${base} ${periodoFrase}`;
+            }
+            return base;
+          },
+        },
+      };
+
+      function buildWhatsAppLink(mensagem) {
+        const texto = mensagem || CLINIC_CONFIG.mensagemPadrao;
+        return `https://api.whatsapp.com/send/?phone=${
+          CLINIC_CONFIG.whatsappNumero
+        }&text=${encodeURIComponent(texto)}&type=phone_number&app_absent=0`;
+      }
+
+      function getClinicOpenStatus() {
+        try {
+          const now = new Date();
+          const formatter = new Intl.DateTimeFormat("en-US", {
+            timeZone: "America/Sao_Paulo",
+            weekday: "short",
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: false,
+          });
+          const parts = formatter.formatToParts(now);
+          const weekday =
+            parts.find((p) => p.type === "weekday")?.value || "Mon";
+          const hour = parseInt(
+            parts.find((p) => p.type === "hour")?.value || "12",
+            10
+          );
+          const minute = parseInt(
+            parts.find((p) => p.type === "minute")?.value || "0",
+            10
+          );
+          const totalMinutes = hour * 60 + minute;
+
+          if (weekday === "Sun") {
+            return { aberto: false, label: "Fechado agora" };
+          }
+          if (weekday === "Sat") {
+            const aberto = totalMinutes >= 9 * 60 && totalMinutes < 12 * 60;
+            return { aberto, label: aberto ? "Aberto agora" : "Fechado agora" };
+          }
+          const aberto = totalMinutes >= 9 * 60 && totalMinutes < 19 * 60;
+          return { aberto, label: aberto ? "Aberto agora" : "Fechado agora" };
+        } catch {
+          return { aberto: true, label: "Aberto agora" };
+        }
+      }
+
+      const SMOOTH_EASE = [0.22, 1, 0.36, 1];
+      const SPRING_CONFIG = { type: "spring", stiffness: 120, damping: 16 };
+
+      /* ========================================================================
+         3. ÍCONES 3D DE VIDRO (SVG + CSS)
+         ======================================================================== */
+      function GlassOrb3D({ className = "w-14 h-14" }) {
+        return (
+          <motion.div
+            animate={{ y: [-3, 3, -3], rotate: [0, 4, 0] }}
+            transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut" }}
+            className={`relative ${className} select-none`}
+            aria-hidden="true"
+          >
+            <svg
+              viewBox="0 0 80 80"
+              className="w-full h-full drop-shadow-[0_10px_18px_rgba(11,107,255,0.38)]"
+            >
+              <defs>
+                <radialGradient id="orbBase" cx="35%" cy="30%" r="65%">
+                  <stop offset="0%" stopColor="#8CE2FF" />
+                  <stop offset="35%" stopColor="#1D8BFF" />
+                  <stop offset="75%" stopColor="#0052D4" />
+                  <stop offset="100%" stopColor="#002D8A" />
+                </radialGradient>
+                <linearGradient
+                  id="orbRibbon1"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.85" />
+                  <stop offset="50%" stopColor="#72D6FF" stopOpacity="0.45" />
+                  <stop offset="100%" stopColor="#0057E7" stopOpacity="0.1" />
+                </linearGradient>
+                <radialGradient id="orbSpec" cx="30%" cy="22%" r="32%">
+                  <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.95" />
+                  <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
+                </radialGradient>
+              </defs>
+              <circle cx="40" cy="40" r="34" fill="url(#orbBase)" />
+              <path
+                d="M14 44 C 24 20, 52 18, 68 38 C 58 58, 28 64, 14 44 Z"
+                fill="url(#orbRibbon1)"
+                opacity="0.7"
+              />
+              <path
+                d="M20 22 C 42 28, 56 46, 54 68"
+                stroke="rgba(255,255,255,0.55)"
+                strokeWidth="3.5"
+                strokeLinecap="round"
+                fill="none"
+              />
+              <ellipse
+                cx="29"
+                cy="24"
+                rx="14"
+                ry="9"
+                fill="url(#orbSpec)"
+                transform="rotate(-24 29 24)"
+              />
+              <circle
+                cx="40"
+                cy="40"
+                r="33.5"
+                fill="none"
+                stroke="rgba(255,255,255,0.45)"
+                strokeWidth="1"
+              />
+            </svg>
+          </motion.div>
+        );
+      }
+
+      function GlassTooth3D({ className = "w-16 h-16" }) {
+        return (
+          <motion.div
+            animate={{ y: [-4, 4, -4] }}
+            transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+            className={`relative ${className} select-none`}
+            aria-hidden="true"
+          >
+            <svg
+              viewBox="0 0 80 80"
+              className="w-full h-full drop-shadow-[0_12px_20px_rgba(18,56,74,0.22)]"
+            >
+              <defs>
+                <linearGradient
+                  id="toothGlass"
+                  x1="15%"
+                  y1="5%"
+                  x2="85%"
+                  y2="95%"
+                >
+                  <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.92" />
+                  <stop offset="45%" stopColor="#CBE8F6" stopOpacity="0.62" />
+                  <stop offset="100%" stopColor="#5D98B8" stopOpacity="0.45" />
+                </linearGradient>
+                <linearGradient
+                  id="toothInner"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.75" />
+                  <stop offset="100%" stopColor="#0B6BFF" stopOpacity="0.22" />
+                </linearGradient>
+              </defs>
+              <path
+                d="M25 14 C16 14 12 22 14 33 C16 44 21 53 23 64 C24 70 30 71 33 65 C35 60 37 52 40 52 C43 52 45 60 47 65 C50 71 56 70 57 64 C59 53 64 44 66 33 C68 22 64 14 55 14 C48 14 44 18 40 18 C36 18 32 14 25 14 Z"
+                fill="url(#toothGlass)"
+                stroke="rgba(255,255,255,0.85)"
+                strokeWidth="1.6"
+              />
+              <path
+                d="M26 20 C21 21 19 26 20 33 C22 41 25 48 27 56"
+                stroke="rgba(255,255,255,0.8)"
+                strokeWidth="2.8"
+                strokeLinecap="round"
+                fill="none"
+              />
+              <circle cx="52" cy="25" r="5" fill="url(#toothInner)" />
+              <path
+                d="M57 18 L59 14 L61 18 L65 20 L61 22 L59 26 L57 22 L53 20 Z"
+                fill="#FFFFFF"
+                opacity="0.9"
+              />
+            </svg>
+          </motion.div>
+        );
+      }
+
+      function GlassTreatmentIcon3D({ type, className = "w-14 h-14" }) {
+        return (
+          <motion.div
+            animate={{ y: [-3, 3, -3] }}
+            transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut" }}
+            className={`relative ${className} select-none shrink-0`}
+            aria-hidden="true"
+          >
+            {type === "implantes" && (
+              <svg
+                viewBox="0 0 72 72"
+                className="w-full h-full drop-shadow-[0_8px_16px_rgba(18,56,74,0.2)]"
+              >
+                <defs>
+                  <linearGradient id="impG" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.92" />
+                    <stop offset="50%" stopColor="#BCE3F7" stopOpacity="0.6" />
+                    <stop offset="100%" stopColor="#2A75B3" stopOpacity="0.45" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M23 12 C17 12 15 18 17 26 C19 32 23 35 36 35 C49 35 53 32 55 26 C57 18 55 12 49 12 C44 12 41 15 36 15 C31 15 28 12 23 12 Z"
+                  fill="url(#impG)"
+                  stroke="rgba(255,255,255,0.85)"
+                  strokeWidth="1.5"
+                />
+                <rect
+                  x="29"
+                  y="36"
+                  width="14"
+                  height="24"
+                  rx="6"
+                  fill="url(#impG)"
+                  stroke="rgba(255,255,255,0.8)"
+                  strokeWidth="1.4"
+                />
+                <path
+                  d="M27 42 H45 M28 48 H44 M29 54 H43"
+                  stroke="rgba(255,255,255,0.9)"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                />
+              </svg>
+            )}
+            {type === "ortodontia" && (
+              <svg
+                viewBox="0 0 72 72"
+                className="w-full h-full drop-shadow-[0_8px_16px_rgba(18,56,74,0.2)]"
+              >
+                <defs>
+                  <linearGradient id="ortG" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.9" />
+                    <stop offset="50%" stopColor="#C4E9FA" stopOpacity="0.55" />
+                    <stop offset="100%" stopColor="#0B6BFF" stopOpacity="0.35" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M12 44 C12 22, 24 14, 36 14 C48 14, 60 22, 60 44 C60 52, 54 56, 48 52 C44 49, 43 32, 36 32 C29 32, 28 49, 24 52 C18 56, 12 52, 12 44 Z"
+                  fill="url(#ortG)"
+                  stroke="rgba(255,255,255,0.88)"
+                  strokeWidth="1.6"
+                />
+                <path
+                  d="M17 34 Q36 22 55 34"
+                  stroke="rgba(255,255,255,0.95)"
+                  strokeWidth="2"
+                  fill="none"
+                  strokeLinecap="round"
+                />
+                <circle cx="24" cy="30" r="3" fill="#FFFFFF" />
+                <circle cx="36" cy="27" r="3.2" fill="#FFFFFF" />
+                <circle cx="48" cy="30" r="3" fill="#FFFFFF" />
+              </svg>
+            )}
+            {type === "estetica" && (
+              <svg
+                viewBox="0 0 72 72"
+                className="w-full h-full drop-shadow-[0_8px_16px_rgba(18,56,74,0.2)]"
+              >
+                <defs>
+                  <linearGradient id="estG" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.95" />
+                    <stop offset="50%" stopColor="#D6F1FF" stopOpacity="0.65" />
+                    <stop offset="100%" stopColor="#3288D9" stopOpacity="0.4" />
+                  </linearGradient>
+                </defs>
+                <polygon
+                  points="36,10 56,28 36,62 16,28"
+                  fill="url(#estG)"
+                  stroke="rgba(255,255,255,0.9)"
+                  strokeWidth="1.5"
+                  strokeLinejoin="round"
+                />
+                <polyline
+                  points="16,28 36,34 56,28"
+                  fill="none"
+                  stroke="rgba(255,255,255,0.85)"
+                  strokeWidth="1.4"
+                />
+                <line
+                  x1="36"
+                  y1="10"
+                  x2="36"
+                  y2="62"
+                  stroke="rgba(255,255,255,0.6)"
+                  strokeWidth="1.2"
+                />
+                <path
+                  d="M55 12 L57 8 L59 12 L63 14 L59 16 L57 20 L55 16 L51 14 Z"
+                  fill="#FFFFFF"
+                />
+              </svg>
+            )}
+            {type === "clinica-geral" && (
+              <svg
+                viewBox="0 0 72 72"
+                className="w-full h-full drop-shadow-[0_8px_16px_rgba(18,56,74,0.2)]"
+              >
+                <defs>
+                  <linearGradient id="cliG" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.92" />
+                    <stop offset="50%" stopColor="#CBE8F6" stopOpacity="0.6" />
+                    <stop offset="100%" stopColor="#2B6F99" stopOpacity="0.45" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M36 10 L56 18 V35 C56 48 47 57 36 62 C25 57 16 48 16 35 V18 L36 10 Z"
+                  fill="url(#cliG)"
+                  stroke="rgba(255,255,255,0.88)"
+                  strokeWidth="1.6"
+                  strokeLinejoin="round"
+                />
+                <path
+                  d="M36 25 V45 M26 35 H46"
+                  stroke="#FFFFFF"
+                  strokeWidth="3.5"
+                  strokeLinecap="round"
+                />
+              </svg>
+            )}
+          </motion.div>
+        );
+      }
+
+      /* ========================================================================
+         4. COMPONENTES REUTILIZÁVEIS DE INTERFACE E ANIMAÇÃO
+         ======================================================================== */
+      function SectionShell({
+        id,
+        bgWord,
+        children,
+        className = "",
+        isHero = false,
+      }) {
+        const ref = useRef(null);
+        const prefersReduced = useReducedMotion();
+        const { scrollYProgress } = useScroll({
+          target: ref,
+          offset: ["start end", "end start"],
+        });
+        const wordY = useTransform(scrollYProgress, [0, 1], [-24, 34]);
+
+        return (
+          <section
+            id={id}
+            ref={ref}
+            className="w-full px-[10px] py-[6px] md:px-5 md:py-3"
+          >
+            <div
+              className={`relative overflow-hidden rounded-[28px] md:rounded-[40px] shadow-[0_24px_60px_-20px_rgba(18,56,74,0.28)] border border-white/40 ${className}`}
+              style={{
+                background:
+                  "linear-gradient(180deg, #C9E0E6 0%, #BBD8E3 32%, #9ABCCF 68%, #7FA3B5 100%)",
+              }}
+            >
+              <motion.div
+                aria-hidden="true"
+                animate={
+                  prefersReduced
+                    ? {}
+                    : {
+                        x: [-18, 22, -18],
+                        y: [-10, 14, -10],
+                        scale: [1, 1.06, 1],
+                      }
+                }
+                transition={{ duration: 16, repeat: Infinity, ease: "easeInOut" }}
+                className="pointer-events-none absolute -top-16 left-1/2 -translate-x-1/2 w-[125%] h-[68%] rounded-full opacity-80"
+                style={{
+                  background:
+                    "radial-gradient(ellipse at center, #DFF3FB 0%, rgba(223,243,251,0.45) 45%, rgba(223,243,251,0) 75%)",
+                }}
+              />
+
+              <motion.div
+                aria-hidden="true"
+                animate={
+                  prefersReduced
+                    ? {}
+                    : {
+                        x: [14, -16, 14],
+                        opacity: [0.35, 0.55, 0.35],
+                      }
+                }
+                transition={{ duration: 13, repeat: Infinity, ease: "easeInOut" }}
+                className="pointer-events-none absolute -bottom-24 right-0 w-[85%] h-[55%] rounded-full"
+                style={{
+                  background:
+                    "radial-gradient(ellipse at center, rgba(223,243,251,0.55) 0%, rgba(127,163,181,0) 70%)",
+                }}
+              />
+
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 opacity-[0.045] mix-blend-overlay"
+                style={{
+                  backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")`,
+                }}
+              />
+
+              {!isHero && bgWord && (
+                <motion.div
+                  aria-hidden="true"
+                  style={{ y: prefersReduced ? 0 : wordY }}
+                  className="pointer-events-none select-none absolute top-4 md:top-6 left-0 right-0 flex justify-center overflow-hidden z-0"
+                >
+                  <span
+                    className="font-serif-display uppercase tracking-[0.04em] text-white/55 whitespace-nowrap leading-none text-[16vw] sm:text-[13vw] md:text-[11vw] lg:text-[132px]"
+                    style={{
+                      WebkitMaskImage:
+                        "linear-gradient(180deg, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.35) 68%, rgba(0,0,0,0) 100%)",
+                      maskImage:
+                        "linear-gradient(180deg, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.35) 68%, rgba(0,0,0,0) 100%)",
+                    }}
+                  >
+                    {bgWord}
+                  </span>
+                </motion.div>
+              )}
+
+              <div className="relative z-10">{children}</div>
+            </div>
+          </section>
+        );
+      }
+
+      function SectionTitle({ line1, line2, dark = false, className = "" }) {
+        return (
+          <motion.h2
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.35 }}
+            transition={{ duration: 0.65, ease: SMOOTH_EASE }}
+            className={`font-light tracking-[-0.02em] leading-[1.06] text-[34px] sm:text-[42px] md:text-[50px] ${
+              dark
+                ? "text-[#12384A]"
+                : "text-white drop-shadow-[0_2px_12px_rgba(18,56,74,0.22)]"
+            } ${className}`}
+          >
+            <span className="block">{line1}</span>
+            <span className="block pl-6 sm:pl-10">
+              <span
+                className={
+                  dark ? "text-[#0B6BFF]/80 mr-2" : "text-[#DFF3FB]/90 mr-2"
+                }
+              >
+                &amp;
+              </span>
+              {line2}
+            </span>
+          </motion.h2>
+        );
+      }
+
+      function PrimaryButton({
+        href,
+        onClick,
+        children,
+        className = "",
+        size = "md",
+        external = true,
+      }) {
+        const btnRef = useRef(null);
+        const [mag, setMag] = useState({ x: 0, y: 0 });
+        const [ripple, setRipple] = useState(null);
+        const prefersReduced = useReducedMotion();
+
+        const handleMouseMove = (e) => {
+          if (prefersReduced || window.innerWidth < 1024) return;
+          const rect = btnRef.current?.getBoundingClientRect();
+          if (!rect) return;
+          const x = (e.clientX - rect.left - rect.width / 2) * 0.14;
+          const y = (e.clientY - rect.top - rect.height / 2) * 0.18;
+          setMag({ x, y });
+        };
+
+        const handleMouseLeave = () => setMag({ x: 0, y: 0 });
+
+        const handleClick = (e) => {
+          const rect = btnRef.current?.getBoundingClientRect();
+          if (rect) {
+            setRipple({
+              x: e.clientX - rect.left,
+              y: e.clientY - rect.top,
+              key: Date.now(),
+            });
+          }
+          if (onClick) onClick(e);
+        };
+
+        const sizeClasses =
+          size === "lg"
+            ? "min-h-[56px] pl-6 pr-2.5 py-2.5 text-[16px]"
+            : "min-h-[48px] pl-5 pr-2 py-2 text-[14px] sm:text-[15px]";
+
+        const content = (
+          <>
+            {!prefersReduced && (
+              <motion.span
+                aria-hidden="true"
+                animate={{ opacity: [0.25, 0.6, 0.25], scale: [1, 1.03, 1] }}
+                transition={{ duration: 2.5, repeat: Infinity, ease: "easeInOut" }}
+                className="pointer-events-none absolute -inset-[3px] rounded-full bg-gradient-to-r from-[#0B6BFF]/45 via-[#52B5FF]/45 to-[#0057E7]/45 blur-[8px] -z-10"
+              />
+            )}
+
+            {!prefersReduced && (
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 overflow-hidden rounded-full"
+              >
+                <span className="btn-shimmer-bar" />
+              </span>
+            )}
+
+            {ripple && (
+              <motion.span
+                key={ripple.key}
+                initial={{ scale: 0, opacity: 0.45 }}
+                animate={{ scale: 4.5, opacity: 0 }}
+                transition={{ duration: 0.55, ease: "easeOut" }}
+                style={{ left: ripple.x, top: ripple.y }}
+                className="pointer-events-none absolute w-10 h-10 -ml-5 -mt-5 rounded-full bg-white/50"
+              />
+            )}
+
+            <span className="relative z-10 font-medium tracking-[-0.01em] whitespace-nowrap">
+              {children}
+            </span>
+
+            <span
+              className={`relative z-10 ml-3 flex items-center justify-center rounded-full bg-white text-[#0057E7] transition-transform duration-300 group-hover:translate-x-0.5 ${
+                size === "lg" ? "w-10 h-10" : "w-8 h-8"
+              }`}
+            >
+              <ArrowRight className={size === "lg" ? "w-5 h-5" : "w-4 h-4"} />
+            </span>
+          </>
+        );
+
+        const sharedClasses = `group relative inline-flex items-center justify-between rounded-full text-white bg-gradient-to-r from-[#0B6BFF] to-[#0057E7] shadow-[0_12px_28px_-8px_rgba(0,87,231,0.58)] hover:shadow-[0_16px_34px_-8px_rgba(11,107,255,0.72)] transition-shadow duration-300 cursor-pointer select-none ${sizeClasses} ${className}`;
+
+        if (href) {
+          return (
+            <motion.a
+              ref={btnRef}
+              href={href}
+              target={external ? "_blank" : undefined}
+              rel={external ? "noopener noreferrer" : undefined}
+              onMouseMove={handleMouseMove}
+              onMouseLeave={handleMouseLeave}
+              onClick={handleClick}
+              animate={{ x: mag.x, y: mag.y }}
+              whileHover={prefersReduced ? {} : { y: -2 }}
+              whileTap={{ scale: 0.96 }}
+              transition={SPRING_CONFIG}
+              className={sharedClasses}
+            >
+              {content}
+            </motion.a>
+          );
+        }
+
+        return (
+          <motion.button
+            ref={btnRef}
+            type="button"
+            onMouseMove={handleMouseMove}
+            onMouseLeave={handleMouseLeave}
+            onClick={handleClick}
+            animate={{ x: mag.x, y: mag.y }}
+            whileHover={prefersReduced ? {} : { y: -2 }}
+            whileTap={{ scale: 0.96 }}
+            transition={SPRING_CONFIG}
+            className={sharedClasses}
+          >
+            {content}
+          </motion.button>
+        );
+      }
+
+      function SecondaryButton({
+        href,
+        onClick,
+        children,
+        className = "",
+        external = false,
+      }) {
+        const sharedClasses = `relative inline-flex items-center justify-center min-h-[48px] px-6 py-2.5 rounded-full bg-white/95 hover:bg-white text-[#12384A] text-[14px] sm:text-[15px] font-medium border border-white/80 shadow-[0_10px_24px_-10px_rgba(18,56,74,0.22)] transition-all duration-300 cursor-pointer select-none overflow-hidden ${className}`;
+
+        if (href) {
+          return (
+            <motion.a
+              href={href}
+              target={external ? "_blank" : undefined}
+              rel={external ? "noopener noreferrer" : undefined}
+              onClick={onClick}
+              whileHover={{ scale: 1.02, y: -1 }}
+              whileTap={{ scale: 0.97 }}
+              transition={SPRING_CONFIG}
+              className={sharedClasses}
+            >
+              {children}
+            </motion.a>
+          );
+        }
+
+        return (
+          <motion.button
+            type="button"
+            onClick={onClick}
+            whileHover={{ scale: 1.02, y: -1 }}
+            whileTap={{ scale: 0.97 }}
+            transition={SPRING_CONFIG}
+            className={sharedClasses}
+          >
+            {children}
+          </motion.button>
+        );
+      }
+
+      function GlassCard({
+        children,
+        className = "",
+        onClick,
+        interactive = true,
+      }) {
+        const cardRef = useRef(null);
+        const [spot, setSpot] = useState({ x: 50, y: 50, visible: false });
+
+        const handlePointerMove = (e) => {
+          if (!interactive || e.pointerType === "touch") return;
+          const rect = cardRef.current?.getBoundingClientRect();
+          if (!rect) return;
+          setSpot({
+            x: ((e.clientX - rect.left) / rect.width) * 100,
+            y: ((e.clientY - rect.top) / rect.height) * 100,
+            visible: true,
+          });
+        };
+
+        return (
+          <div
+            ref={cardRef}
+            onClick={onClick}
+            onPointerMove={handlePointerMove}
+            onPointerLeave={() => setSpot((s) => ({ ...s, visible: false }))}
+            className={`group relative overflow-hidden rounded-[28px] bg-white/18 backdrop-blur-[10px] md:backdrop-blur-xl border border-white/50 shadow-[0_16px_40px_-18px_rgba(18,56,74,0.24)] transition-shadow duration-300 hover:shadow-[0_22px_48px_-16px_rgba(18,56,74,0.3)] ${className}`}
+          >
+            {interactive && (
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 transition-opacity duration-300"
+                style={{
+                  opacity: spot.visible ? 1 : 0,
+                  background: `radial-gradient(280px circle at ${spot.x}% ${spot.y}%, rgba(255,255,255,0.24), transparent 70%)`,
+                }}
+              />
+            )}
+            {children}
+          </div>
+        );
+      }
+
+      function CountUpNumber({ target, decimals = 0, formatPtBR = true }) {
+        const ref = useRef(null);
+        const isInView = useInView(ref, { once: true, amount: 0.5 });
+        const prefersReduced = useReducedMotion();
+        const [value, setValue] = useState(prefersReduced ? target : 0);
+
+        useEffect(() => {
+          if (!isInView || prefersReduced) {
+            setValue(target);
+            return;
+          }
+          let start = null;
+          const duration = 1200;
+          let frameId;
+          const step = (ts) => {
+            if (!start) start = ts;
+            const progress = Math.min((ts - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            setValue(target * eased);
+            if (progress < 1) {
+              frameId = requestAnimationFrame(step);
+            } else {
+              setValue(target);
+            }
+          };
+          frameId = requestAnimationFrame(step);
+          return () => cancelAnimationFrame(frameId);
+        }, [isInView, target, prefersReduced]);
+
+        const formatted = value.toFixed(decimals);
+        return (
+          <span ref={ref}>
+            {formatPtBR ? formatted.replace(".", ",") : formatted}
+          </span>
+        );
+      }
+
+      /* ========================================================================
+         5. TELA DE ABERTURA (SPLASH ~1.2s)
+         ======================================================================== */
+      function SplashScreen({ onDone }) {
+        useEffect(() => {
+          const timer = setTimeout(onDone, 1150);
+          return () => clearTimeout(timer);
+        }, [onDone]);
+
+        return (
+          <motion.div
+            initial={{ opacity: 1 }}
+            exit={{
+              opacity: 0,
+              transition: { duration: 0.45, ease: SMOOTH_EASE },
+            }}
+            className="fixed inset-0 z-50 flex flex-col items-center justify-center px-6"
+            style={{
+              background:
+                "linear-gradient(180deg, #C9E0E6 0%, #DFF3FB 48%, #7FA3B5 100%)",
+            }}
+          >
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.65, ease: SMOOTH_EASE }}
+              className="relative flex flex-col items-center"
+            >
+              <div className="absolute -inset-8 rounded-full bg-white/55 blur-2xl" />
+              <img
+                src={CLINIC_CONFIG.imagens.logo}
+                alt={CLINIC_CONFIG.nome}
+                className="relative h-12 sm:h-14 w-auto object-contain drop-shadow-[0_8px_24px_rgba(18,56,74,0.18)]"
+              />
+              <motion.div
+                initial={{ scaleX: 0 }}
+                animate={{ scaleX: 1 }}
+                transition={{ duration: 0.9, delay: 0.15, ease: SMOOTH_EASE }}
+                className="mt-5 h-[2px] w-28 origin-left rounded-full bg-gradient-to-r from-[#0B6BFF] to-[#DFF3FB]"
+              />
+            </motion.div>
+          </motion.div>
+        );
+      }
+
+      /* ========================================================================
+         5B. LOGO 3D CENTRAL DO HERO (extrusão, brilho especular, halo, tilt e flutuação)
+         ======================================================================== */
+      function HeroLogo3D({ showSplash, heroRef, scrollY }) {
+        const prefersReduced = useReducedMotion();
+        const [entered, setEntered] = useState(false);
+
+        const rawRotateX = useMotionValue(0);
+        const rawRotateY = useMotionValue(0);
+        const rotateX = useSpring(rawRotateX, { stiffness: 120, damping: 16 });
+        const rotateY = useSpring(rawRotateY, { stiffness: 120, damping: 16 });
+
+        const haloX = useTransform(rotateY, [-12, 12], [-18, 18]);
+        const haloY = useTransform(rotateX, [-12, 12], [14, -14]);
+        const extrudeShiftX = useTransform(rotateY, [-12, 12], [3, -3]);
+        const extrudeShiftY = useTransform(rotateX, [-12, 12], [-3, 3]);
+
+        useEffect(() => {
+          if (prefersReduced) return;
+          const target = heroRef?.current;
+          if (!target) return;
+
+          const updateFromCoords = (clientX, clientY) => {
+            const rect = target.getBoundingClientRect();
+            if (!rect.width || !rect.height) return;
+            const normX = ((clientX - rect.left) / rect.width) * 2 - 1;
+            const normY = ((clientY - rect.top) / rect.height) * 2 - 1;
+            const clampedX = Math.max(-1, Math.min(1, normX));
+            const clampedY = Math.max(-1, Math.min(1, normY));
+            rawRotateY.set(clampedX * 12);
+            rawRotateX.set(-clampedY * 12);
+          };
+
+          const handlePointerMove = (e) => {
+            if (e.pointerType === "mouse" || e.pointerType === "pen") {
+              updateFromCoords(e.clientX, e.clientY);
+            }
+          };
+
+          const handleTouchMove = (e) => {
+            if (e.touches && e.touches[0]) {
+              updateFromCoords(e.touches[0].clientX, e.touches[0].clientY);
+            }
+          };
+
+          const resetTilt = () => {
+            rawRotateX.set(0);
+            rawRotateY.set(0);
+          };
+
+          const handleOrientation = (e) => {
+            if (typeof e.gamma !== "number" || typeof e.beta !== "number")
+              return;
+            const ry = Math.max(-12, Math.min(12, (e.gamma / 35) * 12));
+            const rx = Math.max(-12, Math.min(12, ((e.beta - 45) / 35) * -12));
+            rawRotateY.set(ry);
+            rawRotateX.set(rx);
+          };
+
+          target.addEventListener("pointermove", handlePointerMove, {
+            passive: true,
+          });
+          target.addEventListener("pointerleave", resetTilt, { passive: true });
+          target.addEventListener("touchmove", handleTouchMove, {
+            passive: true,
+          });
+          target.addEventListener("touchend", resetTilt, { passive: true });
+          window.addEventListener("deviceorientation", handleOrientation, {
+            passive: true,
+          });
+
+          return () => {
+            target.removeEventListener("pointermove", handlePointerMove);
+            target.removeEventListener("pointerleave", resetTilt);
+            target.removeEventListener("touchmove", handleTouchMove);
+            target.removeEventListener("touchend", resetTilt);
+            window.removeEventListener("deviceorientation", handleOrientation);
+          };
+        }, [heroRef, prefersReduced, rawRotateX, rawRotateY]);
+
+        const logoUrl = CLINIC_CONFIG.imagens.logo;
+        const extrusionLayers = [1, 2, 3, 4, 5, 6, 7];
+
+        return (
+          <motion.div
+            style={{ y: prefersReduced ? 0 : scrollY, perspective: 1000 }}
+            className="relative z-20 mx-auto my-2 sm:my-0 flex flex-col items-center justify-center w-[78vw] max-w-[340px] h-[250px] sm:h-[310px] md:w-auto md:max-w-none md:h-[440px] lg:h-[540px] xl:h-[580px] md:-mt-6 md:-mb-24 lg:-mb-28 pointer-events-none select-none"
+          >
+            {/* Halo de luz radial atrás da logo */}
+            <motion.div
+              aria-hidden="true"
+              style={{
+                x: prefersReduced ? 0 : haloX,
+                y: prefersReduced ? 0 : haloY,
+              }}
+              className="pointer-events-none absolute inset-0 flex items-center justify-center"
+            >
+              <div
+                className="w-[125%] h-[125%] rounded-full"
+                style={{
+                  background:
+                    "radial-gradient(circle at 50% 48%, rgba(16,52,74,0.34) 0%, rgba(18,56,74,0.16) 28%, rgba(223,243,251,0.55) 54%, rgba(223,243,251,0) 76%)",
+                }}
+              />
+            </motion.div>
+
+            {/* Entrada 3D */}
+            <motion.div
+              initial={
+                prefersReduced
+                  ? { opacity: 1, scale: 1, rotateY: 0 }
+                  : {
+                      opacity: 0,
+                      scale: 0.85,
+                      rotateY: -20,
+                      filter: "blur(12px)",
+                    }
+              }
+              animate={
+                showSplash
+                  ? {}
+                  : prefersReduced
+                  ? { opacity: 1, scale: 1, rotateY: 0 }
+                  : {
+                      opacity: 1,
+                      scale: 1,
+                      rotateY: 0,
+                      filter: entered ? "none" : "blur(0px)",
+                    }
+              }
+              transition={{
+                type: "spring",
+                stiffness: 120,
+                damping: 16,
+                delay: 0.14,
+              }}
+              onAnimationComplete={() => {
+                if (!showSplash) setEntered(true);
+              }}
+              className="relative w-full h-full flex items-center justify-center"
+              style={{ transformStyle: "preserve-3d" }}
+            >
+              {/* Flutuação contínua ±10px em ~6s */}
+              <motion.div
+                animate={prefersReduced ? {} : { y: [-10, 10, -10] }}
+                transition={{
+                  duration: 6,
+                  repeat: Infinity,
+                  ease: "easeInOut",
+                }}
+                className="relative w-full h-full flex items-center justify-center"
+                style={{ transformStyle: "preserve-3d" }}
+              >
+                {/* Palco 3D interativo */}
+                <motion.div
+                  style={{
+                    rotateX: prefersReduced ? 0 : rotateX,
+                    rotateY: prefersReduced ? 0 : rotateY,
+                    transformStyle: "preserve-3d",
+                    willChange: "transform",
+                  }}
+                  className="relative w-full h-full aspect-square max-h-full flex items-center justify-center"
+                >
+                  {/* Camadas de extrusão 3D */}
+                  <motion.div
+                    aria-hidden="true"
+                    style={{
+                      x: prefersReduced ? 0 : extrudeShiftX,
+                      y: prefersReduced ? 0 : extrudeShiftY,
+                      transformStyle: "preserve-3d",
+                    }}
+                    className="pointer-events-none absolute inset-0"
+                  >
+                    {extrusionLayers.map((layer) => (
+                      <img
+                        key={layer}
+                        src={logoUrl}
+                        alt=""
+                        aria-hidden="true"
+                        width={600}
+                        height={600}
+                        decoding="async"
+                        loading="eager"
+                        className={`pointer-events-none absolute inset-0 w-full h-full object-contain ${
+                          layer > 4 ? "hidden md:block" : "block"
+                        }`}
+                        style={{
+                          transform: `translate3d(${layer}px, ${layer}px, ${
+                            -layer * 2.5
+                          }px)`,
+                          filter: "brightness(0.55) saturate(1.1)",
+                          backfaceVisibility: "hidden",
+                        }}
+                      />
+                    ))}
+                  </motion.div>
+
+                  {/* Camada principal nítida da logo */}
+                  <img
+                    src={logoUrl}
+                    alt="Logo Doutor Odonto Santo Antônio da Platina"
+                    width={600}
+                    height={600}
+                    decoding="async"
+                    loading="eager"
+                    fetchPriority="high"
+                    className="relative w-full h-full object-contain"
+                    style={{
+                      transform: "translateZ(0)",
+                      backfaceVisibility: "hidden",
+                      filter:
+                        "saturate(1.08) contrast(1.04) drop-shadow(0 -1.5px 1px rgba(255,255,255,0.55)) drop-shadow(0 2px 3px rgba(10,30,46,0.45)) drop-shadow(0 12px 18px rgba(18,56,74,0.36)) drop-shadow(0 28px 36px rgba(10,36,56,0.28))",
+                    }}
+                  />
+
+                  {/* Brilho especular */}
+                  {!prefersReduced && (
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-0 overflow-hidden"
+                      style={{
+                        transform: "translateZ(1px)",
+                        WebkitMaskImage: `url(${logoUrl})`,
+                        maskImage: `url(${logoUrl})`,
+                        WebkitMaskSize: "contain",
+                        maskSize: "contain",
+                        WebkitMaskRepeat: "no-repeat",
+                        maskRepeat: "no-repeat",
+                        WebkitMaskPosition: "center",
+                        maskPosition: "center",
+                      }}
+                    >
+                      <span className="hero-logo-specular-beam" />
+                    </div>
+                  )}
+                </motion.div>
+              </motion.div>
+            </motion.div>
+
+            {/* Sombra elíptica no "chão" */}
+            <motion.div
+              aria-hidden="true"
+              animate={
+                prefersReduced
+                  ? {}
+                  : {
+                      scaleX: [0.84, 1.06, 0.84],
+                      scaleY: [0.86, 1.04, 0.86],
+                      opacity: [0.22, 0.42, 0.22],
+                    }
+              }
+              transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+              className="pointer-events-none mt-1 md:-mt-2 w-[56%] max-w-[260px] h-5 sm:h-6 rounded-full blur-md"
+              style={{
+                background:
+                  "radial-gradient(ellipse at center, rgba(12,38,56,0.52) 0%, rgba(12,38,56,0) 72%)",
+              }}
+            />
+          </motion.div>
+        );
+      }
+
+      /* ========================================================================
+         6. COMPONENTE PRINCIPAL (APP)
+         ======================================================================== */
+      function App() {
+        const [showSplash, setShowSplash] = useState(true);
+        const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+        const [activeNav, setActiveNav] = useState("inicio");
+        const [openAccordion, setOpenAccordion] = useState("implantes");
+
+        const [selectedAreaId, setSelectedAreaId] = useState("implantes");
+        const [selectedProc, setSelectedProc] = useState("Implantes dentários");
+        const [selectedPeriodId, setSelectedPeriodId] = useState("manha");
+        const [typedMessage, setTypedMessage] = useState("");
+
+        const [reviewIndex, setReviewIndex] = useState(0);
+        const [reviewPaused, setReviewPaused] = useState(false);
+
+        const [showFloatingBar, setShowFloatingBar] = useState(false);
+        const [openStatus, setOpenStatus] = useState(() =>
+          getClinicOpenStatus()
+        );
+
+        const heroRef = useRef(null);
+        const agendarRef = useRef(null);
+        const clinicaImgRef = useRef(null);
+        const prefersReduced = useReducedMotion();
+
+        const { scrollYProgress: heroScroll } = useScroll({
+          target: heroRef,
+          offset: ["start start", "end start"],
+        });
+        const facadeY = useTransform(heroScroll, [0, 1], [0, 48]);
+        const heroWordY = useTransform(heroScroll, [0, 1], [0, -28]);
+
+        const { scrollYProgress: clinicaScroll } = useScroll({
+          target: clinicaImgRef,
+          offset: ["start end", "end start"],
+        });
+        const clinicaParallaxY = useTransform(clinicaScroll, [0, 1], [-18, 18]);
+
+        useEffect(() => {
+          const id = setInterval(
+            () => setOpenStatus(getClinicOpenStatus()),
+            60000
+          );
+          return () => clearInterval(id);
+        }, []);
+
+        useEffect(() => {
+          const handleScroll = () => {
+            const heroEl = heroRef.current;
+            const agendarEl = agendarRef.current;
+            if (!heroEl) return;
+
+            const heroRect = heroEl.getBoundingClientRect();
+            const passedHero = heroRect.bottom < 120;
+
+            let agendarVisible = false;
+            if (agendarEl) {
+              const agRect = agendarEl.getBoundingClientRect();
+              agendarVisible =
+                agRect.top < window.innerHeight * 0.85 && agRect.bottom > 100;
+            }
+
+            setShowFloatingBar(passedHero && !agendarVisible);
+
+            const sections = [
+              "inicio",
+              "tratamentos",
+              "clinica",
+              "avaliacoes",
+              "localizacao",
+            ];
+            for (const sec of sections) {
+              const el = document.getElementById(sec);
+              if (el) {
+                const r = el.getBoundingClientRect();
+                if (r.top <= 220 && r.bottom >= 220) {
+                  setActiveNav(sec);
+                  break;
+                }
+              }
+            }
+          };
+
+          window.addEventListener("scroll", handleScroll, { passive: true });
+          handleScroll();
+          return () => window.removeEventListener("scroll", handleScroll);
+        }, []);
+
+        const currentAreaObj = useMemo(
+          () =>
+            CLINIC_CONFIG.tratamentos.find((t) => t.id === selectedAreaId) ||
+            CLINIC_CONFIG.tratamentos[0],
+          [selectedAreaId]
+        );
+
+        const currentPeriodObj = useMemo(
+          () =>
+            CLINIC_CONFIG.periodos.find((p) => p.id === selectedPeriodId) ||
+            CLINIC_CONFIG.periodos[0],
+          [selectedPeriodId]
+        );
+
+        const fullWhatsAppMessage = useMemo(() => {
+          return CLINIC_CONFIG.mensagens.agendamentoRapido(
+            currentAreaObj.area,
+            selectedProc,
+            currentPeriodObj.frase
+          );
+        }, [currentAreaObj, selectedProc, currentPeriodObj]);
+
+        useEffect(() => {
+          if (prefersReduced) {
+            setTypedMessage(fullWhatsAppMessage);
+            return;
+          }
+          let idx = 0;
+          setTypedMessage("");
+          const interval = setInterval(() => {
+            idx += 4;
+            if (idx >= fullWhatsAppMessage.length) {
+              setTypedMessage(fullWhatsAppMessage);
+              clearInterval(interval);
+            } else {
+              setTypedMessage(fullWhatsAppMessage.slice(0, idx));
+            }
+          }, 14);
+          return () => clearInterval(interval);
+        }, [fullWhatsAppMessage, prefersReduced]);
+
+        useEffect(() => {
+          if (reviewPaused) return;
+          const id = setInterval(() => {
+            setReviewIndex(
+              (prev) => (prev + 1) % CLINIC_CONFIG.depoimentos.length
+            );
+          }, 6000);
+          return () => clearInterval(id);
+        }, [reviewPaused]);
+
+        const scrollToSection = (id) => {
+          setMobileMenuOpen(false);
+          const el = document.getElementById(id);
+          if (!el) return;
+          const top = el.getBoundingClientRect().top + window.scrollY - 14;
+          window.scrollTo({ top, behavior: "smooth" });
+        };
+
+        const navLinks = [
+          { id: "inicio", label: "Início" },
+          { id: "tratamentos", label: "Tratamentos" },
+          { id: "clinica", label: "A clínica" },
+          { id: "avaliacoes", label: "Avaliações" },
+          { id: "localizacao", label: "Localização" },
+        ];
+
+        const handleSelectArea = (areaId) => {
+          setSelectedAreaId(areaId);
+          const found = CLINIC_CONFIG.tratamentos.find((t) => t.id === areaId);
+          if (found && found.procedimentos.length > 0) {
+            setSelectedProc(found.procedimentos[0]);
+          }
+        };
+
+        const horaAtual = useMemo(() => {
+          try {
+            return new Intl.DateTimeFormat("pt-BR", {
+              timeZone: "America/Sao_Paulo",
+              hour: "2-digit",
+              minute: "2-digit",
+            }).format(new Date());
+          } catch {
+            return "10:30";
+          }
+        }, []);
+
+        return (
+          <div className="min-h-screen w-full overflow-x-clip bg-[#A9C6DC] text-[#12384A] font-sans-ui selection:bg-[#0B6BFF]/20 selection:text-[#12384A]">
+            {/* TELA DE SPLASH (~1.2s) */}
+            <AnimatePresence>
+              {showSplash && (
+                <SplashScreen onDone={() => setShowSplash(false)} />
+              )}
+            </AnimatePresence>
+
+            {/* MENU FULLSCREEN MOBILE DE VIDRO */}
+            <AnimatePresence>
+              {mobileMenuOpen && (
+                <motion.div
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ duration: 0.25 }}
+                  className="fixed inset-0 z-50 flex flex-col justify-between p-6 bg-[#12384A]/70 backdrop-blur-xl text-white"
+                >
+                  <div className="flex items-center justify-between">
+                    <img
+                      src={CLINIC_CONFIG.imagens.logo}
+                      alt={CLINIC_CONFIG.nome}
+                      className="h-[32px] w-auto object-contain brightness-0 invert"
+                    />
+                    <button
+                      type="button"
+                      aria-label="Fechar menu"
+                      onClick={() => setMobileMenuOpen(false)}
+                      className="w-11 h-11 rounded-full bg-white/15 border border-white/40 flex items-center justify-center text-white"
+                    >
+                      <XIcon className="w-5 h-5" />
+                    </button>
+                  </div>
+
+                  <nav className="flex flex-col gap-3 my-auto">
+                    {navLinks.map((item, idx) => (
+                      <motion.button
+                        key={item.id}
+                        type="button"
+                        initial={{ opacity: 0, x: -24 }}
+                        animate={{ opacity: 1, x: 0 }}
+                        transition={{
+                          delay: 0.06 * idx,
+                          duration: 0.35,
+                          ease: SMOOTH_EASE,
+                        }}
+                        onClick={() => scrollToSection(item.id)}
+                        className="text-left text-[28px] font-light tracking-[-0.02em] py-2 border-b border-white/15 flex items-center justify-between"
+                      >
+                        <span>{item.label}</span>
+                        <ArrowUpRight className="w-5 h-5 opacity-70" />
+                      </motion.button>
+                    ))}
+                  </nav>
+
+                  <div className="flex flex-col gap-3 pb-4">
+                    <PrimaryButton
+                      href={buildWhatsAppLink()}
+                      size="lg"
+                      className="w-full"
+                    >
+                      Agendar pelo WhatsApp
+                    </PrimaryButton>
+                    <a
+                      href={CLINIC_CONFIG.instagramUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="min-h-[48px] rounded-full bg-white/15 border border-white/35 flex items-center justify-center gap-2 text-white text-[15px] font-medium"
+                    >
+                      <InstagramIcon className="w-4 h-4" />
+                      Seguir no Instagram
+                    </a>
+                  </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
+
+            {/* =================================================================
+                HERO (min-h-[700px] e min-h-[100svh])
+                ================================================================= */}
+            <div
+              ref={heroRef}
+              id="inicio"
+              className="w-full px-[10px] pt-[10px] pb-[6px] md:px-5 md:pt-5 md:pb-3"
+            >
+              <div
+                className="relative overflow-hidden rounded-[28px] md:rounded-[40px] min-h-[700px] min-h-[100svh] flex flex-col justify-between shadow-[0_28px_70px_-22px_rgba(18,56,74,0.32)] border border-white/45"
+                style={{
+                  background:
+                    "linear-gradient(180deg, #C9E0E6 0%, #BBD8E3 35%, #95B8CC 72%, #769BB0 100%)",
+                }}
+              >
+                {/* Aurora central */}
+                <motion.div
+                  aria-hidden="true"
+                  animate={
+                    prefersReduced
+                      ? {}
+                      : {
+                          x: [-15, 20, -15],
+                          y: [-12, 12, -12],
+                          scale: [1, 1.05, 1],
+                        }
+                  }
+                  transition={{
+                    duration: 15,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  }}
+                  className="pointer-events-none absolute top-[6%] left-1/2 -translate-x-1/2 w-[120%] h-[62%] rounded-full"
+                  style={{
+                    background:
+                      "radial-gradient(ellipse at center, #DFF3FB 0%, rgba(223,243,251,0.5) 45%, rgba(223,243,251,0) 75%)",
+                  }}
+                />
+
+                {/* Grão sutil */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 opacity-[0.045] mix-blend-overlay"
+                  style={{
+                    backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")`,
+                  }}
+                />
+
+                {/* NAVBAR DENTRO DO CARTÃO */}
+                <header className="relative z-30 flex items-center justify-between px-4 pt-4 sm:px-7 sm:pt-6 lg:px-10 lg:pt-7">
+                  <a
+                    href="#inicio"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      scrollToSection("inicio");
+                    }}
+                    className="flex items-center shrink-0"
+                    aria-label={CLINIC_CONFIG.nome}
+                  >
+                    <img
+                      src={CLINIC_CONFIG.imagens.logo}
+                      alt={CLINIC_CONFIG.nome}
+                      className="h-[30px] md:h-[36px] w-auto object-contain drop-shadow-[0_2px_8px_rgba(18,56,74,0.12)]"
+                    />
+                  </a>
+
+                  <nav className="hidden lg:flex items-center gap-1.5 bg-white/15 backdrop-blur-md px-2 py-1.5 rounded-full border border-white/35">
+                    {navLinks.map((item) => {
+                      const isActive = activeNav === item.id;
+                      return (
+                        <button
+                          key={item.id}
+                          type="button"
+                          onClick={() => scrollToSection(item.id)}
+                          className={`px-4 py-1.5 rounded-full text-[13px] transition-all duration-200 cursor-pointer ${
+                            isActive
+                              ? "bg-white/35 text-[#12384A] font-medium border border-white/75 shadow-sm"
+                              : "text-[#12384A]/80 hover:text-[#12384A] hover:bg-white/20 border border-transparent"
+                          }`}
+                        >
+                          {item.label}
+                        </button>
+                      );
+                    })}
+                  </nav>
+
+                  <div className="flex items-center gap-2">
+                    <motion.button
+                      type="button"
+                      whileHover={{ scale: 1.03 }}
+                      whileTap={{ scale: 0.96 }}
+                      onClick={() => scrollToSection("agendar")}
+                      className="min-h-[44px] px-5 rounded-full bg-white text-[#12384A] text-[13px] sm:text-[14px] font-medium shadow-[0_8px_20px_-6px_rgba(18,56,74,0.2)] hover:bg-white/95 cursor-pointer"
+                    >
+                      Agendar
+                    </motion.button>
+
+                    <button
+                      type="button"
+                      aria-label="Abrir menu"
+                      onClick={() => setMobileMenuOpen(true)}
+                      className="lg:hidden w-11 h-11 rounded-full bg-white/25 backdrop-blur-md border border-white/55 flex items-center justify-center text-[#12384A] shadow-sm"
+                    >
+                      <MenuIcon className="w-5 h-5" />
+                    </button>
+                  </div>
+                </header>
+
+                {/* TEXTO GIGANTE AO FUNDO (ATRÁS DA LOGO 3D) */}
+                <motion.div
+                  aria-hidden="true"
+                  initial={{ opacity: 0, y: 28, filter: "blur(10px)" }}
+                  animate={
+                    showSplash
+                      ? {}
+                      : { opacity: 1, y: 0, filter: "blur(0px)" }
+                  }
+                  transition={{ duration: 0.9, delay: 0.1, ease: SMOOTH_EASE }}
+                  style={{ y: prefersReduced ? 0 : heroWordY }}
+                  className="pointer-events-none select-none absolute inset-x-0 top-[11%] sm:top-[12%] md:top-[11%] z-10 flex flex-col items-center justify-center overflow-hidden px-2"
+                >
+                  <div
+                    className="md:hidden flex flex-col items-center leading-[0.86] font-serif-display uppercase text-white/62 text-center w-full"
+                    style={{
+                      WebkitMaskImage:
+                        "linear-gradient(180deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0.65) 62%, rgba(0,0,0,0) 100%)",
+                      maskImage:
+                        "linear-gradient(180deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0.65) 62%, rgba(0,0,0,0) 100%)",
+                    }}
+                  >
+                    <span className="text-[20.5vw] tracking-[0.02em]">
+                      DOUTOR
+                    </span>
+                    <span className="text-[20.5vw] tracking-[0.02em]">
+                      ODONTO
+                    </span>
+                  </div>
+
+                  <div
+                    className="hidden md:block font-serif-display uppercase text-white/62 whitespace-nowrap leading-none text-[10.8vw] xl:text-[148px] tracking-[0.03em]"
+                    style={{
+                      WebkitMaskImage:
+                        "linear-gradient(180deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0.5) 68%, rgba(0,0,0,0) 100%)",
+                      maskImage:
+                        "linear-gradient(180deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0.5) 68%, rgba(0,0,0,0) 100%)",
+                    }}
+                  >
+                    DOUTOR ODONTO
+                  </div>
+                </motion.div>
+
+                {/* LOGO OFICIAL 3D AO CENTRO */}
+                <HeroLogo3D
+                  showSplash={showSplash}
+                  heroRef={heroRef}
+                  scrollY={facadeY}
+                />
+
+                {/* BASE DO HERO: TÍTULO + BOTÕES + PÍLULA GOOGLE + 3 CARDS */}
+                <div className="relative z-30 mt-auto px-4 pb-5 sm:px-7 sm:pb-7 lg:px-10 lg:pb-9">
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-x-0 bottom-0 h-[115%] bg-gradient-to-t from-[#5F869D]/65 via-[#7FA3B5]/35 to-transparent -z-10"
+                  />
+
+                  <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-5 mb-6 lg:mb-7">
+                    <div className="max-w-[460px]">
+                      <motion.h1
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={showSplash ? {} : { opacity: 1, y: 0 }}
+                        transition={{
+                          duration: 0.7,
+                          delay: 0.32,
+                          ease: SMOOTH_EASE,
+                        }}
+                        className="font-light tracking-[-0.025em] leading-[1.05] text-[36px] sm:text-[46px] lg:text-[54px] text-white drop-shadow-[0_2px_16px_rgba(18,56,74,0.28)]"
+                      >
+                        <span className="block">Seu sorriso</span>
+                        <span className="block pl-6 sm:pl-10">
+                          <span className="text-[#DFF3FB]/90 mr-2">&amp;</span>
+                          sua confiança
+                        </span>
+                      </motion.h1>
+
+                      <motion.p
+                        initial={{ opacity: 0, y: 14 }}
+                        animate={showSplash ? {} : { opacity: 1, y: 0 }}
+                        transition={{
+                          duration: 0.65,
+                          delay: 0.42,
+                          ease: SMOOTH_EASE,
+                        }}
+                        className="mt-3 text-[14px] sm:text-[15px] text-white/92 font-normal leading-relaxed max-w-[380px] drop-shadow-[0_1px_6px_rgba(18,56,74,0.25)]"
+                      >
+                        Implantes, ortodontia, estética e clínica geral em Santo
+                        Antônio da Platina.
+                      </motion.p>
+
+                      <motion.div
+                        initial={{ opacity: 0, y: 14 }}
+                        animate={showSplash ? {} : { opacity: 1, y: 0 }}
+                        transition={{
+                          duration: 0.65,
+                          delay: 0.5,
+                          ease: SMOOTH_EASE,
+                        }}
+                        className="mt-5 flex flex-wrap items-center gap-3"
+                      >
+                        <PrimaryButton href={buildWhatsAppLink()}>
+                          Agendar pelo WhatsApp
+                        </PrimaryButton>
+                        <SecondaryButton
+                          onClick={() => scrollToSection("tratamentos")}
+                        >
+                          Ver tratamentos
+                        </SecondaryButton>
+                      </motion.div>
+                    </div>
+
+                    <motion.button
+                      type="button"
+                      onClick={() => scrollToSection("avaliacoes")}
+                      initial={{ opacity: 0, y: 14 }}
+                      animate={showSplash ? {} : { opacity: 1, y: 0 }}
+                      transition={{
+                        duration: 0.65,
+                        delay: 0.52,
+                        ease: SMOOTH_EASE,
+                      }}
+                      className="self-start lg:self-end inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-white/18 backdrop-blur-md border border-white/50 text-white text-[13px] sm:text-[14px] font-medium shadow-[0_10px_24px_-10px_rgba(18,56,74,0.28)] hover:bg-white/25 transition-colors cursor-pointer"
+                    >
+                      <span
+                        className="text-[#FFE066] tracking-[1px]"
+                        aria-hidden="true"
+                      >
+                        ★★★★★
+                      </span>
+                      <span>
+                        Google · <strong>4,9</strong> (
+                        {CLINIC_CONFIG.totalAvaliacoes} avaliações)
+                      </span>
+                    </motion.button>
+                  </div>
+
+                  {/* 3 CARDS NA BASE */}
+                  <motion.div
+                    initial={{ opacity: 0, y: 24 }}
+                    animate={showSplash ? {} : { opacity: 1, y: 0 }}
+                    transition={{
+                      duration: 0.75,
+                      delay: 0.58,
+                      ease: SMOOTH_EASE,
+                    }}
+                    className="flex md:grid md:grid-cols-3 gap-3.5 md:gap-4 overflow-x-auto md:overflow-visible snap-x snap-mandatory no-scrollbar -mx-4 px-4 md:mx-0 md:px-0 pb-1"
+                  >
+                    {/* CARD 1: Card branco em destaque */}
+                    <div
+                      onClick={() => scrollToSection("agendar")}
+                      className="order-1 md:order-2 shrink-0 w-[82%] sm:w-[68%] md:w-auto snap-center cursor-pointer group relative rounded-[28px] bg-white/95 hover:bg-white text-[#12384A] p-5 sm:p-6 shadow-[0_20px_45px_-14px_rgba(18,56,74,0.3)] border border-white transition-transform duration-300 hover:-translate-y-1 flex flex-col justify-between min-h-[188px]"
+                    >
+                      <div className="flex items-start justify-between gap-3">
+                        <div className="relative -mt-2 -ml-1 flex items-center justify-center">
+                          <GlassOrb3D className="w-14 h-14" />
+                        </div>
+                        <span className="w-9 h-9 rounded-full bg-[#12384A]/8 border border-[#12384A]/15 flex items-center justify-center text-[#12384A] transition-transform duration-300 group-hover:rotate-45">
+                          <ArrowUpRight className="w-4 h-4" />
+                        </span>
+                      </div>
+
+                      <div className="mt-4">
+                        <h3 className="text-[20px] font-medium tracking-[-0.02em] leading-snug text-[#12384A]">
+                          Agende sua avaliação
+                        </h3>
+                        <p className="mt-1.5 text-[13.5px] text-[#12384A]/75 leading-relaxed">
+                          Escolha o tratamento e fale com a equipe no WhatsApp
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* CARD 2: Card de vidro com Dente 3D */}
+                    <GlassCard
+                      onClick={() => scrollToSection("clinica")}
+                      className="order-2 md:order-1 shrink-0 w-[82%] sm:w-[68%] md:w-auto snap-center cursor-pointer p-5 sm:p-6 flex flex-col justify-between min-h-[188px]"
+                    >
+                      <div className="flex items-start justify-between gap-2">
+                        <span className="inline-flex items-center px-3 py-1 rounded-full bg-white/20 border border-white/45 text-white text-[12px] font-medium">
+                          Equipe atenciosa
+                        </span>
+                        <span className="w-9 h-9 rounded-full bg-white/20 border border-white/45 flex items-center justify-center text-white transition-transform duration-300 group-hover:rotate-45">
+                          <ArrowUpRight className="w-4 h-4" />
+                        </span>
+                      </div>
+
+                      <div className="mt-3 flex items-end gap-3.5">
+                        <GlassTooth3D className="w-16 h-16 shrink-0" />
+                        <p className="text-[17px] sm:text-[18px] font-light leading-snug text-white drop-shadow-[0_1px_6px_rgba(18,56,74,0.22)]">
+                          Do acolhimento ao consultório, com cuidado
+                        </p>
+                      </div>
+                    </GlassCard>
+
+                    {/* CARD 3: Card de vidro com 4,9 */}
+                    <GlassCard
+                      onClick={() => scrollToSection("avaliacoes")}
+                      className="order-3 shrink-0 w-[82%] sm:w-[68%] md:w-auto snap-center cursor-pointer p-5 sm:p-6 flex flex-col justify-between min-h-[188px]"
+                    >
+                      <div className="flex items-start justify-between">
+                        <div className="text-[48px] sm:text-[54px] font-light leading-none tracking-[-0.03em] text-white drop-shadow-[0_2px_10px_rgba(18,56,74,0.2)]">
+                          <CountUpNumber target={4.9} decimals={1} />
+                        </div>
+                        <span className="w-9 h-9 rounded-full bg-white/20 border border-white/45 flex items-center justify-center text-white transition-transform duration-300 group-hover:rotate-45">
+                          <ArrowUpRight className="w-4 h-4" />
+                        </span>
+                      </div>
+
+                      <p className="mt-4 text-[13.5px] sm:text-[14px] text-white/90 leading-relaxed">
+                        Nota no Google, com{" "}
+                        <strong className="font-semibold text-white">
+                          {CLINIC_CONFIG.totalAvaliacoes} avaliações
+                        </strong>{" "}
+                        de pacientes
+                      </p>
+                    </GlassCard>
+                  </motion.div>
+                </div>
+              </div>
+            </div>
+
+            {/* =================================================================
+                A) FAIXA MARQUEE INFINITO SOBRE VIDRO
+                ================================================================= */}
+            <div className="w-full px-[10px] py-[6px] md:px-5 md:py-2.5">
+              <div className="overflow-hidden rounded-[22px] md:rounded-[28px] bg-white/28 backdrop-blur-[10px] border border-white/55 py-3.5 shadow-[0_10px_28px_-14px_rgba(18,56,74,0.18)]">
+                <div className="marquee-track">
+                  {[0, 1].map((dup) => (
+                    <div key={dup} className="flex items-center shrink-0">
+                      {CLINIC_CONFIG.marqueeItens.map((item) => (
+                        <span
+                          key={`${dup}-${item}`}
+                          className="inline-flex items-center text-[14px] sm:text-[15px] font-medium text-[#12384A] px-4 sm:px-6 whitespace-nowrap"
+                        >
+                          {item}
+                          <span className="ml-8 sm:ml-12 text-[#0B6BFF]/70">
+                            •
+                          </span>
+                        </span>
+                      ))}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            {/* =================================================================
+                B) TRATAMENTOS
+                ================================================================= */}
+            <SectionShell id="tratamentos" bgWord="TRATAMENTOS">
+              <div className="px-4 py-10 sm:px-8 sm:py-14 lg:px-12 lg:py-16">
+                <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 md:mb-12">
+                  <div>
+                    <span className="inline-flex items-center px-3.5 py-1 rounded-full bg-white/25 border border-white/55 text-[#12384A] text-[12px] font-medium mb-4">
+                      Cuidado completo
+                    </span>
+                    <SectionTitle line1="Tratamentos" line2="cuidados" />
+                  </div>
+                  <p className="text-[14.5px] sm:text-[15px] text-[#12384A]/85 max-w-[380px] leading-relaxed">
+                    Toque em qualquer procedimento abaixo para iniciar seu
+                    atendimento no WhatsApp com a mensagem já pronta.
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-5">
+                  {CLINIC_CONFIG.tratamentos.map((item, idx) => {
+                    const isOpen = openAccordion === item.id;
+                    return (
+                      <motion.div
+                        key={item.id}
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, amount: 0.2 }}
+                        transition={{
+                          duration: 0.55,
+                          delay: idx * 0.08,
+                          ease: SMOOTH_EASE,
+                        }}
+                      >
+                        <GlassCard className="p-5 sm:p-6 lg:p-7 h-full flex flex-col justify-between bg-white/24">
+                          <div>
+                            <button
+                              type="button"
+                              onClick={() =>
+                                setOpenAccordion(isOpen ? "" : item.id)
+                              }
+                              className="w-full flex items-center justify-between gap-3 text-left md:cursor-default"
+                              aria-expanded={isOpen}
+                            >
+                              <div className="flex items-center gap-3.5">
+                                <GlassTreatmentIcon3D
+                                  type={item.id}
+                                  className="w-12 h-12 sm:w-14 sm:h-14"
+                                />
+                                <div>
+                                  <h3 className="text-[19px] sm:text-[21px] font-medium text-[#12384A] leading-tight">
+                                    {item.area}
+                                  </h3>
+                                  <p className="text-[13px] text-[#12384A]/75 mt-0.5 hidden sm:block">
+                                    {item.descricao}
+                                  </p>
+                                </div>
+                              </div>
+
+                              <span
+                                className={`md:hidden w-10 h-10 shrink-0 rounded-full bg-white/30 border border-white/55 flex items-center justify-center text-[#12384A] transition-transform duration-300 ${
+                                  isOpen ? "rotate-180" : ""
+                                }`}
+                              >
+                                <ChevronDown className="w-5 h-5" />
+                              </span>
+                            </button>
+
+                            <div
+                              className={`${
+                                isOpen ? "block" : "hidden"
+                              } md:block`}
+                            >
+                              <p className="text-[13.5px] text-[#12384A]/80 mt-3 sm:hidden">
+                                {item.descricao}
+                              </p>
+
+                              <div className="mt-4 flex flex-wrap gap-2">
+                                {item.procedimentos.map((proc) => (
+                                  <motion.a
+                                    key={proc}
+                                    href={buildWhatsAppLink(
+                                      CLINIC_CONFIG.mensagens.porProcedimento(
+                                        proc
+                                      )
+                                    )}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    whileHover={{ y: -1, scale: 1.01 }}
+                                    whileTap={{ scale: 0.97 }}
+                                    className="inline-flex items-center gap-1.5 min-h-[44px] px-3.5 py-2 rounded-full bg-white/55 hover:bg-white text-[#12384A] text-[13px] sm:text-[13.5px] font-medium border border-white/75 shadow-sm transition-colors"
+                                  >
+                                    <span>{proc}</span>
+                                    <ArrowUpRight className="w-3.5 h-3.5 text-[#0B6BFF] shrink-0" />
+                                  </motion.a>
+                                ))}
+                              </div>
+
+                              <div className="mt-5 pt-4 border-t border-white/35 flex items-center justify-between">
+                                <a
+                                  href={buildWhatsAppLink(
+                                    CLINIC_CONFIG.mensagens.porArea(item.area)
+                                  )}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="inline-flex items-center gap-2 min-h-[44px] px-5 py-2 rounded-full bg-[#12384A] hover:bg-[#0E2D3D] text-white text-[13.5px] font-medium transition-colors"
+                                >
+                                  <span>Agendar {item.areaCurta}</span>
+                                  <ArrowRight className="w-4 h-4" />
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                        </GlassCard>
+                      </motion.div>
+                    );
+                  })}
+                </div>
+              </div>
+            </SectionShell>
+
+            {/* =================================================================
+                C) AGENDAMENTO RÁPIDO (id="agendar")
+                ================================================================= */}
+            <div ref={agendarRef}>
+              <SectionShell id="agendar" bgWord="AGENDAMENTO">
+                <div className="px-4 py-10 sm:px-8 sm:py-14 lg:px-12 lg:py-16">
+                  <div className="mb-8 md:mb-10">
+                    <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/25 border border-white/55 text-[#12384A] text-[12px] font-medium mb-4">
+                      <SparklesIcon className="w-3.5 h-3.5 text-[#0B6BFF]" />
+                      Em 3 passos simples
+                    </span>
+                    <SectionTitle line1="Agendamento" line2="praticidade" />
+                  </div>
+
+                  <GlassCard
+                    interactive={false}
+                    className="p-5 sm:p-7 lg:p-9 bg-white/28"
+                  >
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                      <div className="lg:col-span-7 space-y-6">
+                        <div>
+                          <div className="flex items-center gap-2.5 mb-3">
+                            <span className="w-7 h-7 rounded-full bg-[#0B6BFF] text-white text-[13px] font-semibold flex items-center justify-center">
+                              1
+                            </span>
+                            <span className="text-[15px] font-medium text-[#12384A]">
+                              Escolha a área do atendimento
+                            </span>
+                          </div>
+                          <div className="flex flex-wrap gap-2">
+                            {CLINIC_CONFIG.tratamentos.map((t) => {
+                              const active = selectedAreaId === t.id;
+                              return (
+                                <button
+                                  key={t.id}
+                                  type="button"
+                                  onClick={() => handleSelectArea(t.id)}
+                                  className={`min-h-[44px] px-4 py-2 rounded-full text-[13.5px] font-medium transition-all cursor-pointer border ${
+                                    active
+                                      ? "bg-[#12384A] text-white border-[#12384A] shadow-md"
+                                      : "bg-white/60 text-[#12384A] border-white/80 hover:bg-white"
+                                  }`}
+                                >
+                                  {t.areaCurta}
+                                </button>
+                              );
+                            })}
+                          </div>
+                        </div>
+
+                        <div>
+                          <div className="flex items-center gap-2.5 mb-3">
+                            <span className="w-7 h-7 rounded-full bg-[#0B6BFF] text-white text-[13px] font-semibold flex items-center justify-center">
+                              2
+                            </span>
+                            <span className="text-[15px] font-medium text-[#12384A]">
+                              Escolha o procedimento
+                            </span>
+                          </div>
+                          <AnimatePresence mode="wait">
+                            <motion.div
+                              key={selectedAreaId}
+                              initial={{ opacity: 0, y: 8 }}
+                              animate={{ opacity: 1, y: 0 }}
+                              exit={{ opacity: 0, y: -8 }}
+                              transition={{ duration: 0.25 }}
+                              className="flex flex-wrap gap-2"
+                            >
+                              {currentAreaObj.procedimentos.map((proc) => {
+                                const active = selectedProc === proc;
+                                return (
+                                  <button
+                                    key={proc}
+                                    type="button"
+                                    onClick={() => setSelectedProc(proc)}
+                                    className={`min-h-[44px] px-4 py-2 rounded-full text-[13.5px] font-medium transition-all cursor-pointer border flex items-center gap-1.5 ${
+                                      active
+                                        ? "bg-[#0B6BFF] text-white border-[#0B6BFF] shadow-md"
+                                        : "bg-white/60 text-[#12384A] border-white/80 hover:bg-white"
+                                    }`}
+                                  >
+                                    {active && (
+                                      <CheckIcon className="w-3.5 h-3.5" />
+                                    )}
+                                    <span>{proc}</span>
+                                  </button>
+                                );
+                              })}
+                            </motion.div>
+                          </AnimatePresence>
+                        </div>
+
+                        <div>
+                          <div className="flex items-center gap-2.5 mb-3">
+                            <span className="w-7 h-7 rounded-full bg-[#0B6BFF] text-white text-[13px] font-semibold flex items-center justify-center">
+                              3
+                            </span>
+                            <span className="text-[15px] font-medium text-[#12384A]">
+                              Qual período você prefere?
+                            </span>
+                          </div>
+                          <div className="flex flex-wrap gap-2">
+                            {CLINIC_CONFIG.periodos.map((p) => {
+                              const active = selectedPeriodId === p.id;
+                              return (
+                                <button
+                                  key={p.id}
+                                  type="button"
+                                  onClick={() => setSelectedPeriodId(p.id)}
+                                  className={`min-h-[44px] px-4 py-2 rounded-full text-[13.5px] font-medium transition-all cursor-pointer border ${
+                                    active
+                                      ? "bg-[#12384A] text-white border-[#12384A] shadow-md"
+                                      : "bg-white/60 text-[#12384A] border-white/80 hover:bg-white"
+                                  }`}
+                                >
+                                  {p.label}
+                                </button>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      </div>
+
+                      <div className="lg:col-span-5 flex flex-col gap-5">
+                        <div className="rounded-[24px] bg-white/75 backdrop-blur-md border border-white/85 p-4 sm:p-5 shadow-[0_14px_32px_-12px_rgba(18,56,74,0.2)]">
+                          <div className="flex items-center gap-2.5 pb-3 mb-3 border-b border-[#12384A]/10">
+                            <div className="w-9 h-9 rounded-full bg-[#25D366]/15 flex items-center justify-center text-[#128C7E]">
+                              <MessageCircleIcon className="w-5 h-5" />
+                            </div>
+                            <div>
+                              <p className="text-[13.5px] font-semibold text-[#12384A] leading-tight">
+                                Prévia da sua mensagem
+                              </p>
+                              <p className="text-[12px] text-[#12384A]/65">
+                                WhatsApp · {CLINIC_CONFIG.whatsappExibicao}
+                              </p>
+                            </div>
+                          </div>
+
+                          <div className="rounded-2xl rounded-tr-sm bg-[#DCF8C6] text-[#12384A] p-3.5 sm:p-4 text-[13.5px] leading-relaxed shadow-sm">
+                            <p className="min-h-[78px]">{typedMessage}</p>
+                            <div className="mt-1.5 flex items-center justify-end gap-1 text-[11px] text-[#12384A]/60">
+                              <span>{horaAtual}</span>
+                              <CheckCheckIcon className="w-3.5 h-3.5 text-[#34B7F1]" />
+                            </div>
+                          </div>
+                        </div>
+
+                        <PrimaryButton
+                          href={buildWhatsAppLink(fullWhatsAppMessage)}
+                          size="lg"
+                          className="w-full"
+                        >
+                          Continuar no WhatsApp
+                        </PrimaryButton>
+                      </div>
+                    </div>
+                  </GlassCard>
+                </div>
+              </SectionShell>
+            </div>
+
+            {/* =================================================================
+                D) A CLÍNICA
+                ================================================================= */}
+            <SectionShell id="clinica" bgWord="A CLÍNICA">
+              <div className="px-4 py-10 sm:px-8 sm:py-14 lg:px-12 lg:py-16">
+                <div className="mb-8 md:mb-10">
+                  <span className="inline-flex items-center px-3.5 py-1 rounded-full bg-white/25 border border-white/55 text-[#12384A] text-[12px] font-medium mb-4">
+                    Santo Antônio da Platina
+                  </span>
+                  <SectionTitle line1="A clínica" line2="acolhimento" />
+                </div>
+
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-stretch">
+                  <div
+                    ref={clinicaImgRef}
+                    className="lg:col-span-7 relative overflow-hidden rounded-[28px] border border-white/60 shadow-[0_20px_48px_-16px_rgba(18,56,74,0.28)] min-h-[300px] sm:min-h-[380px] lg:min-h-[440px]"
+                  >
+                    <motion.img
+                      style={{ y: prefersReduced ? 0 : clinicaParallaxY }}
+                      src={CLINIC_CONFIG.imagens.fachada}
+                      alt="Fachada da clínica Doutor Odonto no Centro de Santo Antônio da Platina"
+                      loading="lazy"
+                      className="w-full h-[112%] -mt-[6%] object-cover object-center"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#12384A]/65 via-transparent to-transparent" />
+                    <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6">
+                      <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-md border border-white/45 text-white text-[12.5px] font-medium">
+                        <span
+                          className={`w-2 h-2 rounded-full ${
+                            openStatus.aberto
+                              ? "bg-[#4ADE80] animate-pulse"
+                              : "bg-amber-300"
+                          }`}
+                        />
+                        <span>{openStatus.label}</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="lg:col-span-5 flex flex-col gap-4 justify-between">
+                    <GlassCard className="p-5 sm:p-6 bg-white/28">
+                      <p className="text-[15px] sm:text-[16px] text-[#12384A] leading-relaxed">
+                        Acreditamos em um atendimento humano, tranquilo e
+                        transparente. Desde a recepção até o consultório,
+                        cuidamos de cada detalhe para oferecer um ambiente que
+                        transmite confiança e explicações claras sobre todas as
+                        etapas do seu tratamento.
+                      </p>
+                    </GlassCard>
+
+                    <GlassCard className="p-5 sm:p-6 bg-white/24 space-y-4">
+                      <div className="flex items-start gap-3">
+                        <div className="w-10 h-10 rounded-full bg-white/45 flex items-center justify-center text-[#0B6BFF] shrink-0">
+                          <MapPin className="w-5 h-5" />
+                        </div>
+                        <div>
+                          <h3 className="text-[14px] font-semibold text-[#12384A]">
+                            Endereço
+                          </h3>
+                          <p className="text-[13.5px] text-[#12384A]/85 leading-snug mt-0.5">
+                            {CLINIC_CONFIG.endereco}
+                          </p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-3 pt-3 border-t border-white/35">
+                        <div className="w-10 h-10 rounded-full bg-white/45 flex items-center justify-center text-[#0B6BFF] shrink-0">
+                          <ClockIcon className="w-5 h-5" />
+                        </div>
+                        <div className="w-full">
+                          <div className="flex items-center justify-between gap-2">
+                            <h3 className="text-[14px] font-semibold text-[#12384A]">
+                              Horários
+                            </h3>
+                            <span
+                              className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11.5px] font-medium ${
+                                openStatus.aberto
+                                  ? "bg-emerald-500/20 text-emerald-950 border border-emerald-500/40"
+                                  : "bg-slate-800/15 text-[#12384A] border border-[#12384A]/20"
+                              }`}
+                            >
+                              <span
+                                className={`w-1.5 h-1.5 rounded-full ${
+                                  openStatus.aberto
+                                    ? "bg-emerald-500"
+                                    : "bg-slate-500"
+                                }`}
+                              />
+                              {openStatus.label}
+                            </span>
+                          </div>
+                          <ul className="mt-1.5 space-y-1 text-[13.5px] text-[#12384A]/85">
+                            {CLINIC_CONFIG.horariosDetalhados.map((h) => (
+                              <li
+                                key={h.dias}
+                                className="flex justify-between gap-2"
+                              >
+                                <span>{h.dias}</span>
+                                <span className="font-medium">{h.horario}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      </div>
+                    </GlassCard>
+
+                    <SecondaryButton
+                      href={CLINIC_CONFIG.instagramUrl}
+                      external
+                      className="w-full gap-2"
+                    >
+                      <InstagramIcon className="w-4 h-4 text-[#0B6BFF]" />
+                      <span>Seguir no Instagram</span>
+                      <ArrowUpRight className="w-4 h-4 opacity-70" />
+                    </SecondaryButton>
+                  </div>
+                </div>
+              </div>
+            </SectionShell>
+
+            {/* =================================================================
+                E) AVALIAÇÕES
+                ================================================================= */}
+            <SectionShell id="avaliacoes" bgWord="AVALIAÇÕES">
+              <div className="px-4 py-10 sm:px-8 sm:py-14 lg:px-12 lg:py-16">
+                <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 md:mb-12">
+                  <div>
+                    <span className="inline-flex items-center px-3.5 py-1 rounded-full bg-white/25 border border-white/55 text-[#12384A] text-[12px] font-medium mb-4">
+                      Experiências reais
+                    </span>
+                    <SectionTitle line1="Avaliações" line2="confiança" />
+                  </div>
+
+                  <GlassCard
+                    interactive={false}
+                    className="px-6 py-4 bg-white/28 flex items-center gap-4 self-start md:self-end"
+                  >
+                    <div className="text-[44px] sm:text-[52px] font-light leading-none text-[#12384A] tracking-[-0.03em]">
+                      <CountUpNumber target={4.9} decimals={1} />
+                    </div>
+                    <div>
+                      <div className="flex items-center gap-0.5 text-[#F59E0B]">
+                        {[...Array(5)].map((_, i) => (
+                          <StarIcon key={i} className="w-4 h-4 fill-current" />
+                        ))}
+                      </div>
+                      <p className="mt-1 text-[13.5px] font-medium text-[#12384A]">
+                        <CountUpNumber target={113} decimals={0} /> avaliações
+                        no Google
+                      </p>
+                    </div>
+                  </GlassCard>
+                </div>
+
+                <div
+                  onMouseEnter={() => setReviewPaused(true)}
+                  onMouseLeave={() => setReviewPaused(false)}
+                  onTouchStart={() => setReviewPaused(true)}
+                  onTouchEnd={() => setReviewPaused(false)}
+                  className="relative"
+                >
+                  <div className="overflow-hidden">
+                    <AnimatePresence mode="wait">
+                      <motion.div
+                        key={reviewIndex}
+                        initial={{ opacity: 0, x: 28 }}
+                        animate={{ opacity: 1, x: 0 }}
+                        exit={{ opacity: 0, x: -28 }}
+                        transition={{ duration: 0.4, ease: SMOOTH_EASE }}
+                        drag="x"
+                        dragConstraints={{ left: 0, right: 0 }}
+                        onDragEnd={(_, info) => {
+                          if (info.offset.x < -50) {
+                            setReviewIndex(
+                              (prev) =>
+                                (prev + 1) % CLINIC_CONFIG.depoimentos.length
+                            );
+                          } else if (info.offset.x > 50) {
+                            setReviewIndex(
+                              (prev) =>
+                                (prev - 1 + CLINIC_CONFIG.depoimentos.length) %
+                                CLINIC_CONFIG.depoimentos.length
+                            );
+                          }
+                        }}
+                        className="cursor-grab active:cursor-grabbing"
+                      >
+                        <GlassCard className="p-6 sm:p-8 lg:p-10 bg-white/30 max-w-[860px] mx-auto">
+                          <div className="flex items-center gap-1 text-[#F59E0B] mb-4">
+                            {[...Array(5)].map((_, i) => (
+                              <StarIcon
+                                key={i}
+                                className="w-4 h-4 fill-current"
+                              />
+                            ))}
+                          </div>
+                          <blockquote className="text-[16px] sm:text-[19px] lg:text-[21px] font-light text-[#12384A] leading-relaxed">
+                            “{CLINIC_CONFIG.depoimentos[reviewIndex].texto}”
+                          </blockquote>
+                          <p className="mt-5 text-[13.5px] font-medium text-[#12384A]/75">
+                            {CLINIC_CONFIG.depoimentos[reviewIndex].autor}
+                          </p>
+                        </GlassCard>
+                      </motion.div>
+                    </AnimatePresence>
+                  </div>
+
+                  <div className="mt-6 flex items-center justify-center gap-4">
+                    <button
+                      type="button"
+                      aria-label="Avaliação anterior"
+                      onClick={() =>
+                        setReviewIndex(
+                          (prev) =>
+                            (prev - 1 + CLINIC_CONFIG.depoimentos.length) %
+                            CLINIC_CONFIG.depoimentos.length
+                        )
+                      }
+                      className="w-11 h-11 rounded-full bg-white/35 hover:bg-white/60 border border-white/60 flex items-center justify-center text-[#12384A] transition-colors cursor-pointer"
+                    >
+                      <ChevronLeft className="w-5 h-5" />
+                    </button>
+
+                    <div className="flex items-center gap-2">
+                      {CLINIC_CONFIG.depoimentos.map((d, i) => (
+                        <button
+                          key={d.id}
+                          type="button"
+                          aria-label={`Ver avaliação ${i + 1}`}
+                          onClick={() => setReviewIndex(i)}
+                          className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer ${
+                            i === reviewIndex
+                              ? "w-8 bg-[#0B6BFF]"
+                              : "w-2.5 bg-white/65 hover:bg-white"
+                          }`}
+                        />
+                      ))}
+                    </div>
+
+                    <button
+                      type="button"
+                      aria-label="Próxima avaliação"
+                      onClick={() =>
+                        setReviewIndex(
+                          (prev) =>
+                            (prev + 1) % CLINIC_CONFIG.depoimentos.length
+                        )
+                      }
+                      className="w-11 h-11 rounded-full bg-white/35 hover:bg-white/60 border border-white/60 flex items-center justify-center text-[#12384A] transition-colors cursor-pointer"
+                    >
+                      <ChevronRight className="w-5 h-5" />
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </SectionShell>
+
+            {/* =================================================================
+                F) LOCALIZAÇÃO
+                ================================================================= */}
+            <SectionShell id="localizacao" bgWord="LOCALIZAÇÃO">
+              <div className="px-4 py-10 sm:px-8 sm:py-14 lg:px-12 lg:py-16">
+                <div className="mb-8 md:mb-10">
+                  <span className="inline-flex items-center px-3.5 py-1 rounded-full bg-white/25 border border-white/55 text-[#12384A] text-[12px] font-medium mb-4">
+                    Fácil acesso no Centro
+                  </span>
+                  <SectionTitle line1="Localização" line2="acesso" />
+                </div>
+
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-stretch">
+                  <div className="lg:col-span-7 overflow-hidden rounded-[28px] border border-white/65 shadow-[0_20px_48px_-16px_rgba(18,56,74,0.25)] min-h-[300px] sm:min-h-[360px] bg-white/40">
+                    <iframe
+                      title="Mapa da Doutor Odonto Santo Antônio da Platina"
+                      src={CLINIC_CONFIG.mapsEmbedUrl}
+                      className="w-full h-full min-h-[300px] sm:min-h-[360px] border-0"
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                    />
+                  </div>
+
+                  <GlassCard className="lg:col-span-5 p-6 sm:p-7 bg-white/28 flex flex-col justify-between gap-6">
+                    <div className="space-y-5">
+                      <div>
+                        <h3 className="text-[18px] font-medium text-[#12384A]">
+                          {CLINIC_CONFIG.nome}
+                        </h3>
+                        <p className="mt-1.5 text-[14.5px] text-[#12384A]/85 leading-relaxed">
+                          {CLINIC_CONFIG.endereco}
+                        </p>
+                      </div>
+
+                      <div className="pt-4 border-t border-white/40">
+                        <p className="text-[13px] font-semibold uppercase tracking-wider text-[#12384A]/65 mb-2">
+                          Horário de atendimento
+                        </p>
+                        <p className="text-[14px] text-[#12384A]/90 leading-relaxed">
+                          {CLINIC_CONFIG.horarioResumo}
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="flex flex-col gap-3">
+                      <PrimaryButton
+                        href={CLINIC_CONFIG.mapsRouteUrl}
+                        className="w-full"
+                      >
+                        <span className="inline-flex items-center gap-2">
+                          <NavigationIcon className="w-4 h-4" />
+                          Traçar rota
+                        </span>
+                      </PrimaryButton>
+                      <SecondaryButton
+                        href={CLINIC_CONFIG.googleMapsUrl}
+                        external
+                        className="w-full gap-2"
+                      >
+                        <ExternalLinkIcon className="w-4 h-4 text-[#0B6BFF]" />
+                        <span>Abrir no Google Maps</span>
+                      </SecondaryButton>
+                    </div>
+                  </GlassCard>
+                </div>
+              </div>
+            </SectionShell>
+
+            {/* =================================================================
+                G) CTA FINAL
+                ================================================================= */}
+            <SectionShell bgWord="AGENDE">
+              <div className="px-4 py-14 sm:px-8 sm:py-16 lg:py-20 text-center flex flex-col items-center">
+                <motion.h2
+                  initial={{ opacity: 0, y: 18 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.4 }}
+                  transition={{ duration: 0.65, ease: SMOOTH_EASE }}
+                  className="font-light tracking-[-0.02em] leading-[1.1] text-[32px] sm:text-[42px] md:text-[50px] text-white drop-shadow-[0_2px_14px_rgba(18,56,74,0.24)] max-w-[680px]"
+                >
+                  Pronto para cuidar do seu sorriso?
+                </motion.h2>
+                <p className="mt-3 text-[15px] text-white/90 max-w-[460px]">
+                  Fale com a nossa equipe pelo WhatsApp e escolha o horário mais
+                  conveniente para a sua avaliação.
+                </p>
+                <div className="mt-7">
+                  <PrimaryButton href={buildWhatsAppLink()} size="lg">
+                    Agendar pelo WhatsApp
+                  </PrimaryButton>
+                </div>
+              </div>
+            </SectionShell>
+
+            {/* =================================================================
+                H) RODAPÉ
+                ================================================================= */}
+            <footer className="w-full px-[10px] pt-[6px] pb-24 md:px-5 md:pt-3 md:pb-8">
+              <div className="rounded-[28px] md:rounded-[36px] bg-white/45 backdrop-blur-md border border-white/65 px-5 py-8 sm:px-8 lg:px-12 shadow-[0_14px_36px_-18px_rgba(18,56,74,0.2)]">
+                <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                  <div className="md:col-span-5">
+                    <img
+                      src={CLINIC_CONFIG.imagens.logo}
+                      alt={CLINIC_CONFIG.nome}
+                      loading="lazy"
+                      className="h-9 w-auto object-contain"
+                    />
+                    <p className="mt-3 text-[13.5px] text-[#12384A]/80 leading-relaxed max-w-[340px]">
+                      {CLINIC_CONFIG.endereco}
+                    </p>
+                  </div>
+
+                  <div className="md:col-span-4">
+                    <h3 className="text-[13px] font-semibold uppercase tracking-wider text-[#12384A]/65 mb-2">
+                      Horários
+                    </h3>
+                    <p className="text-[13.5px] text-[#12384A]/85 leading-relaxed">
+                      {CLINIC_CONFIG.horarioResumo}
+                    </p>
+                  </div>
+
+                  <div className="md:col-span-3 flex flex-col gap-2.5">
+                    <h3 className="text-[13px] font-semibold uppercase tracking-wider text-[#12384A]/65">
+                      Contato
+                    </h3>
+                    <a
+                      href={buildWhatsAppLink()}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 text-[14px] font-medium text-[#12384A] hover:text-[#0B6BFF] transition-colors"
+                    >
+                      <PhoneIcon className="w-4 h-4 text-[#0B6BFF]" />
+                      {CLINIC_CONFIG.whatsappExibicao}
+                    </a>
+                    <a
+                      href={CLINIC_CONFIG.instagramUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 text-[14px] font-medium text-[#12384A] hover:text-[#0B6BFF] transition-colors"
+                    >
+                      <InstagramIcon className="w-4 h-4 text-[#0B6BFF]" />
+                      Instagram
+                    </a>
+                  </div>
+                </div>
+
+                <div className="mt-7 pt-5 border-t border-[#12384A]/12 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[12.5px] text-[#12384A]/70">
+                  <p>
+                    © 2026 {CLINIC_CONFIG.nome}. Todos os direitos reservados.
+                  </p>
+                  {CLINIC_CONFIG.responsavelTecnico && (
+                    <p>
+                      Responsável técnico: {CLINIC_CONFIG.responsavelTecnico}
+                    </p>
+                  )}
+                </div>
+              </div>
+            </footer>
+
+            {/* =================================================================
+                BARRA FLUTUANTE MOBILE
+                ================================================================= */}
+            <AnimatePresence>
+              {showFloatingBar && (
+                <motion.div
+                  initial={{ y: 96, opacity: 0 }}
+                  animate={{ y: 0, opacity: 1 }}
+                  exit={{ y: 96, opacity: 0 }}
+                  transition={SPRING_CONFIG}
+                  className="md:hidden fixed bottom-0 inset-x-0 z-40 px-3 pt-2"
+                  style={{
+                    paddingBottom: "max(12px, env(safe-area-inset-bottom))",
+                  }}
+                >
+                  <a
+                    href={buildWhatsAppLink()}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between w-full min-h-[54px] pl-5 pr-2.5 py-2 rounded-full bg-gradient-to-r from-[#0B6BFF] to-[#0057E7] text-white shadow-[0_14px_32px_-6px_rgba(0,87,231,0.65)] border border-white/30"
+                  >
+                    <span className="flex items-center gap-2.5 text-[15px] font-medium">
+                      <span className="relative flex h-2.5 w-2.5">
+                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#4ADE80] opacity-75" />
+                        <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#4ADE80]" />
+                      </span>
+                      Agendar avaliação
+                    </span>
+                    <span className="w-10 h-10 rounded-full bg-white text-[#0057E7] flex items-center justify-center">
+                      <MessageCircleIcon className="w-5 h-5" />
+                    </span>
+                  </a>
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </div>
+        );
+      }
+
+      const root = ReactDOM.createRoot(document.getElementById("root"));
+      root.render(<App />);
+    </script>
+  </body>
+</html>
